@@ -251,11 +251,6 @@ easier is however not that many. Some general recommendations:
 * Let each row correspond to one observation 
 * Let all variables in the dataset have the same
 unit of observation 
-  [Den här skrivningen känns svår. Räcker det med att skriva
-det som kommer efter? förklara vad som menas. Handlar detta om att data
-kan organiseras i flera "tabeller", ex en med "basic charcteristics" och
-en rad per skalle, och en annan med flera rader per skalle? Det är i
-alla fall ett av Wickhams förslag.]{.mark} 
 * Let each cell contain only a single value
 
 In the following examples, there are often combinations of flaws, not
