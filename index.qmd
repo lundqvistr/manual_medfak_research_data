@@ -10,7 +10,7 @@ of data files structured in ways that have made the work of research har , both 
 A PhD student at the start of their research career can't be expected to know how to structure a data file so that it stays useful for years to come. The student therefore depends on the supervisor and others in the project knowing enough about this, and on that knowledge being passed on early in the doctoral training. This is a fragile system.
 
 
-# What is this document?
+## What is this document?
 
 This document is intended as a template for how to structure research
 data files at the Medical faculty of Umeå University. We hope it will help researchers and staff avoid problems with data management, analysis and archiving, both during a project and after it ends. If the recommendations are adopted widely across the faculty, they should also make it easier for research groups to collaborate.
@@ -31,7 +31,7 @@ to make your life in research smoother.
 
 It should be noted that the document is a "Work in progress". It will evolve, hopefully with input from yourself and other readers.
 
-# For whom is this document written?
+## For whom is this document written?
 
 The primary audience is of course those new in research, such as PhD
 students. There are however others involved which also could make use of
@@ -42,7 +42,7 @@ used by supervisors to ease the way for their students. So the targeted
 audience is a general one: staff in any way involved in research - PhD
 students, supervisors,... - inexperienced and experienced alike.
 
-# The scope for this document
+## The scope for this document
 
 A very short description of a typical research process, at least the
 quantitative type we are focusing on here, is the following figure:
@@ -176,7 +176,6 @@ limitations to what can be made open when it comes to data in typical
 medical research. It is also an area where both practical and legal
 issues have to be considered, so it is often necessary to consult legal
 and technical staff.
-
 
 
 # Principles for data file organization
