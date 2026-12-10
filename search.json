@@ -514,7 +514,17 @@
     "href": "sections/16-appendices.html",
     "title": "16  Appendices",
     "section": "",
-    "text": "16.1 Codebook in Excel",
+    "text": "16.1 Codebook in Excel\nA codebook should provide clear descriptions of variables and codes used. There is not any definite template for how codeboks should be structured, and it is possible that you can use the siftware of your choice to set up a codebook. In case you do not use such support, codebooks can be set up in Excel or similar.\nOne example is the way Socialstyrelsen delivers data. The following is from LISA:\nThe second sheet contains details abour variables:\nThe third sheet lists explanations of codes used:\nThis could of course be explanded with details such as units for measurements or other relevant information about the dataset.",
+    "crumbs": [
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Appendices</span>"
+    ]
+  },
+  {
+    "objectID": "sections/16-appendices.html#codebook-in-excel",
+    "href": "sections/16-appendices.html#codebook-in-excel",
+    "title": "16  Appendices",
+    "section": "",
+    "text": "Sheet 1: Tabeller, an overall list of files delivered\n\n\n\n\n\n\nSheet 2: Variabler, an list of variables in all files delivered\n\n\n\n\n\n\nSheet 3: Tabeller, an overall list of files delivered",
     "crumbs": [
       "<span class='chapter-number'>16</span>  <span class='chapter-title'>Appendices</span>"
     ]
