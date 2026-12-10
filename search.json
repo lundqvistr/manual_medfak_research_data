@@ -362,91 +362,91 @@
   {
     "objectID": "sections/08-manual-entry.html",
     "href": "sections/08-manual-entry.html",
-    "title": "8  Advice for manual of data",
+    "title": "8  Advice for manual entry of data",
     "section": "",
     "text": "8.1 Systems for data entry\nThe recommendations made in this document are meant to be valid for any kind of data, irrespective of whether the source is someone else or if you have entered data manually yourself. Such manual entry is an important stage where you should strive to minimize the risk for errors and to make the entry process as smooth as possible.\nData could be entered in a number of ways:",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual of data</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual entry of data</span>"
     ]
   },
   {
     "objectID": "sections/08-manual-entry.html#systems-for-data-entry",
     "href": "sections/08-manual-entry.html#systems-for-data-entry",
-    "title": "8  Advice for manual of data",
+    "title": "8  Advice for manual entry of data",
     "section": "",
-    "text": "System\nComments\n\n\n\n\nExcel/spreadsheets\nPossible, flexible and available, but not particlarly safe. Consider adding “validation” to the data entry.\n\n\nStatistical software (SPSS, Stata R,…)\nWorks similarly to spreadsheets, perhaps less flexible and usually without validation procedures.\n\n\nRedcap or other systems for “case report forms”\nWorks quite well, validation is possible, data can be exported to formats suitable for import into statistical software.\n\n\nDatabase systems: MS Access, SQL,…\nPerhaps the safest tool, however setting up a good database structure is not always that straightforward.",
+    "text": "System\nComments\n\n\n\n\nExcel/spreadsheets\nPossible, flexible and available, but not particularly safe. Consider adding “validation” to the data entry.\n\n\nStatistical software (SPSS, Stata, R, …)\nWorks similarly to spreadsheets, perhaps less flexible and usually without validation procedures.\n\n\nREDCap or other systems for “case report forms”\nWorks quite well, validation is possible, data can be exported to formats suitable for import into statistical software.\n\n\nDatabase systems: MS Access, SQL,…\nPerhaps the safest tool, however setting up a good database structure is not always that straightforward.",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual of data</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual entry of data</span>"
     ]
   },
   {
     "objectID": "sections/08-manual-entry.html#keep-the-structure-simple-in-order-to-minimize-errors",
     "href": "sections/08-manual-entry.html#keep-the-structure-simple-in-order-to-minimize-errors",
-    "title": "8  Advice for manual of data",
+    "title": "8  Advice for manual entry of data",
     "section": "8.2 Keep the structure simple in order to minimize errors",
-    "text": "8.2 Keep the structure simple in order to minimize errors\nWhatever structure, one single file for all data or data split in separate parts, make your utmost to set up a simple structure which is easy for all involved parties to understand and follow. Simplicity, consistency and ease of use is the best way to minimize errors and to avoid timeconsuming pitfalls.",
+    "text": "8.2 Keep the structure simple in order to minimize errors\nWhatever structure, one single file for all data or data split in separate parts, make your utmost to set up a simple structure which is easy for all involved parties to understand and follow. Simplicity, consistency and ease of use is the best way to minimize errors and to avoid time-consuming pitfalls.",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual of data</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual entry of data</span>"
     ]
   },
   {
     "objectID": "sections/08-manual-entry.html#different-worksheets-or-different-files-for-data-in-the-same-individuals",
     "href": "sections/08-manual-entry.html#different-worksheets-or-different-files-for-data-in-the-same-individuals",
-    "title": "8  Advice for manual of data",
+    "title": "8  Advice for manual entry of data",
     "section": "8.3 Different worksheets or different files for data in the same individuals",
-    "text": "8.3 Different worksheets or different files for data in the same individuals\nIf you use a spreadsheet for manual entry and there are different sources for the basic sources, such as repeated data from different time points, then the different pieces can be stored as separate files or as separate worksheets in one single spreadsheet.",
+    "text": "8.3 Different worksheets or different files for data in the same individuals\nIf you use a spreadsheet for manual entry and there are different sources for the data, such as repeated data from different time points, then the different pieces can be stored as separate files or as separate worksheets in one single spreadsheet.",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual of data</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual entry of data</span>"
     ]
   },
   {
     "objectID": "sections/08-manual-entry.html#if-there-are-questions-put-comments-in-adjoining-columns",
     "href": "sections/08-manual-entry.html#if-there-are-questions-put-comments-in-adjoining-columns",
-    "title": "8  Advice for manual of data",
+    "title": "8  Advice for manual entry of data",
     "section": "8.4 If there are questions, put comments in adjoining columns",
     "text": "8.4 If there are questions, put comments in adjoining columns\nBad example:\n\n\n\nid\nsex\nhba1c_0\nhba1c_3m\nhba1c_12m\n\n\n\n\n1\nm\n34\n36?\n38\n\n\n2\nm\n32\n32\n33 (error?)\n\n\n\nGood example:\n\n\n\nid\nsex\nhba1c_0\nhba1c_0_com\nhba1c_3m\nhba1c_3m_\ncom hba1c\n_12 hba1c_12_com\n\n\n\n\n1\nm\n34\n\n36\n?\n38\n\n\n\n2\nm\n32\n\n32\n\n33\nerror?",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual of data</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual entry of data</span>"
     ]
   },
   {
     "objectID": "sections/08-manual-entry.html#dates",
     "href": "sections/08-manual-entry.html#dates",
-    "title": "8  Advice for manual of data",
+    "title": "8  Advice for manual entry of data",
     "section": "8.5 Dates",
     "text": "8.5 Dates\nIn many research projects, time is involved. Counting the time from diagnosis to death and delimiting the records to some specific time period are common tasks. In order to make the treatment of time variables as simple as possible, there are some general suggestions especially relevant when you enter dates manually:\n\nBe consistent. Whatever way dates are entered, use one system.\nAvoid formats for dates which can be misunderstood: 121110 could mean Nov 10 2012, Nov 12 2010 or even Dec 11 2010.\nA good way to enter dates in line with international standards (ISO 8601) is the YYYY-MM-DD format, i.e. four digits for the year and two for month and day respectively. The “-” separator is preferred, but not always necessary.\nA safe way to enter dates (and times if needed) is to use separate variables for year, month and day (and possibly hour, minute and second too). There are most certainly procedures in your statistical software which can be used to combine these into a working date/time variable.",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual of data</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual entry of data</span>"
     ]
   },
   {
     "objectID": "sections/08-manual-entry.html#no-calculated-values-in-the-raw-data-files",
     "href": "sections/08-manual-entry.html#no-calculated-values-in-the-raw-data-files",
-    "title": "8  Advice for manual of data",
+    "title": "8  Advice for manual entry of data",
     "section": "8.6 No calculated values in the raw data files",
     "text": "8.6 No calculated values in the raw data files\nBad example:\n\n\n\nid\nsex\nhba1c_0\nhba1c_0_c\nhba1c_3m\nhba1c_3m_c\nhba1c_12\nm hba1c_12m_c\n\n\n\n\n1\nm\n34\n\n36\n?\n38\n\n\n\n2\nm\n32\n\n32\n\n33\nerror?\n\n\n.\n.\n.\n.\n.\n.\n.\n.\n\n\n.\n.\n.\n.\n.\n.\n.\n.\n\n\n.\n.\n.\n.\n.\n.\n.\n.\n\n\n356\nf\n31\n\n31\n\n30\n\n\n\nMean\n\n32.3\n\n32.1\n\n31.9\n\n\n\nStd\n\n3.4\n\n3.5\n\n3.6\n\n\n\n\nSuch additions of means and/or other calculated entities have no place in your raw data. In the best case, it only makes the structure more complicated than necessary. In the worst case, you end up using such aggregated values in your subsequent calculations.",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual of data</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual entry of data</span>"
     ]
   },
   {
     "objectID": "sections/08-manual-entry.html#multicentre-studies",
     "href": "sections/08-manual-entry.html#multicentre-studies",
-    "title": "8  Advice for manual of data",
+    "title": "8  Advice for manual entry of data",
     "section": "8.7 Multicentre studies",
     "text": "8.7 Multicentre studies\nMulticentre studies are prevalent. In most cases, there is an overall ambition to collect data in the centres in a streamlined fashion. Our experience however is that the resulting parts from the centres often are unnecessarily different. Some examples:\n\nFormats for dates differ, one centre could have used “2025.01.01” and another “250101”\nIn one centre, someone finds ways to “simplify” their own data entry using special formats, not taking into account that their part then becomes different from the parts from other centres\nData is structured and stored in an Excel file with a “visual” layout rather than having separate files or at least separate worksheets for each centre\n\n\nThe overall recommendation is that you devote time and energy on communication and calibrating the procedures for data entry. Also try to make all involved understand that even small changes in the data entry procedures will cause problems. On a more technical level, if you use Excel or similar, try also to add “validation” of the contents in the columns in order to minimize the risk for errors and inconsistencies.",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual of data</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual entry of data</span>"
     ]
   },
   {
     "objectID": "sections/08-manual-entry.html#check-the-entered-data",
     "href": "sections/08-manual-entry.html#check-the-entered-data",
-    "title": "8  Advice for manual of data",
+    "title": "8  Advice for manual entry of data",
     "section": "8.8 Check the entered data",
-    "text": "8.8 Check the entered data\nTyping errors are unavoidable. Depending on the size and importance of the data, consider letting two persons enter the same data independently (double entry) and comparing the files, or re-checking a random sample of records against the source documents. For example,always check minimum and maximum values and the frequencies of all codes.",
+    "text": "8.8 Check the entered data\nTyping errors are unavoidable. Depending on the size and importance of the data, consider letting two persons enter the same data independently (double entry) and comparing the files, or re-checking a random sample of records against the source documents. For example, always check minimum and maximum values and the frequencies of all codes.",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual of data</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Advice for manual entry of data</span>"
     ]
   },
   {
