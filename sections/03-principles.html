@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-f96d2219453da0876632d9fd1d208777.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-fd437c11ef914449285a5c26e0daa494.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -243,12 +243,12 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#keep-your-variable-names-short" id="toc-keep-your-variable-names-short" class="nav-link" data-scroll-target="#keep-your-variable-names-short"><span class="header-section-number">3.8.3</span> Keep your variable names short</a></li>
   <li><a href="#use-only-lower-case-letters" id="toc-use-only-lower-case-letters" class="nav-link" data-scroll-target="#use-only-lower-case-letters"><span class="header-section-number">3.8.4</span> Use only lower case letters</a></li>
   <li><a href="#variables-measured-at-different-time-points" id="toc-variables-measured-at-different-time-points" class="nav-link" data-scroll-target="#variables-measured-at-different-time-points"><span class="header-section-number">3.8.5</span> Variables measured at different time points</a></li>
+  <li><a href="#do-not-include-explanations-of-codes-in-the-variable-name" id="toc-do-not-include-explanations-of-codes-in-the-variable-name" class="nav-link" data-scroll-target="#do-not-include-explanations-of-codes-in-the-variable-name"><span class="header-section-number">3.8.6</span> Do not include explanations of codes in the variable name</a></li>
   </ul></li>
-  <li><a href="#do-not-include-explanations-of-codes-in-the-variable-name" id="toc-do-not-include-explanations-of-codes-in-the-variable-name" class="nav-link" data-scroll-target="#do-not-include-explanations-of-codes-in-the-variable-name"><span class="header-section-number">3.9</span> Do not include explanations of codes in the variable name</a></li>
-  <li><a href="#wide-or-long-format" id="toc-wide-or-long-format" class="nav-link" data-scroll-target="#wide-or-long-format"><span class="header-section-number">3.10</span> Wide or long format?</a>
+  <li><a href="#wide-or-long-format" id="toc-wide-or-long-format" class="nav-link" data-scroll-target="#wide-or-long-format"><span class="header-section-number">3.9</span> Wide or long format?</a>
   <ul class="collapse">
-  <li><a href="#wide-format" id="toc-wide-format" class="nav-link" data-scroll-target="#wide-format"><span class="header-section-number">3.10.1</span> Wide format</a></li>
-  <li><a href="#long-format" id="toc-long-format" class="nav-link" data-scroll-target="#long-format"><span class="header-section-number">3.10.2</span> Long format</a></li>
+  <li><a href="#wide-format" id="toc-wide-format" class="nav-link" data-scroll-target="#wide-format"><span class="header-section-number">3.9.1</span> Wide format</a></li>
+  <li><a href="#long-format" id="toc-long-format" class="nav-link" data-scroll-target="#long-format"><span class="header-section-number">3.9.2</span> Long format</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -281,7 +281,7 @@ ul.task-list li input[type="checkbox"] {
 <p>The list of problems when dealing with research data can be made very long. There are however some more common problems:</p>
 <ul>
 <li><p>Inconsistencies in naming variables can make coding and writing challenging</p></li>
-<li><p>Lack of documention of variable content and codes used can make calculations or creation of new derived variables more or less impossible</p></li>
+<li><p>Lack of documentation of variable content and codes used can make calculations or creation of new derived variables more or less impossible</p></li>
 <li><p>Data structured in visually appealing format - parts of data placed in different spots in the file, colored cells,… - is often difficult to process for statistical analysis</p></li>
 <li><p>A database is often a changing entity. A structure which is not well-defined in advance can make the subsequent work a lot more difficult than needed.</p></li>
 <li><p>New data points might be added, others can be filtered out from analysis.</p></li>
@@ -307,7 +307,7 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td><code>Individual</code></td>
-<td>Any kind of “basic unit”: a person, an animal, an organization,… It does not necessarily denote a human, but the term <em>individual</em> will for the of simplicity be used throughout this document</td>
+<td>Any kind of “basic unit”: a person, an animal, an organization,… It does not necessarily denote a human, but the term <em>individual</em> will for the sake of simplicity be used throughout this document</td>
 </tr>
 <tr class="even">
 <td><code>Observation</code></td>
@@ -450,7 +450,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>When the dategories are mutually exclusive, there is only need for one variable/column. When there can be more than one category, as when the question is “Which of the following medications have been prescribed?”, this could be dealt with in several ways, see <a href="#multiple-response">Multiple response</a>.</p>
+<p>When the categories are mutually exclusive, there is only need for one variable/column. When there can be more than one category, as when the question is “Which of the following medications have been prescribed?”, this could be dealt with in several ways, see <a href="#multiple-response">Multiple response</a>.</p>
 </section>
 </section>
 <section id="each-row-corresponds-to-one-observation" class="level2" data-number="3.5">
@@ -873,7 +873,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="variable-names" class="level2" data-number="3.8">
 <h2 data-number="3.8" class="anchored" data-anchor-id="variable-names"><span class="header-section-number">3.8</span> Variable names</h2>
-<p>We recommend using a simple structure as it well works everywhere. Be consistent.</p>
+<p>We recommend using a simple structure as it works well everywhere. Be consistent.</p>
 <section id="use-names-in-english" class="level3" data-number="3.8.1">
 <h3 data-number="3.8.1" class="anchored" data-anchor-id="use-names-in-english"><span class="header-section-number">3.8.1</span> Use names in English</h3>
 <ul>
@@ -909,22 +909,22 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="variables-measured-at-different-time-points" class="level3" data-number="3.8.5">
 <h3 data-number="3.8.5" class="anchored" data-anchor-id="variables-measured-at-different-time-points"><span class="header-section-number">3.8.5</span> Variables measured at different time points</h3>
-<p>Given that the dataset is in a wide format (see <a href="#wide-or-long-format">Wide or long format?</a>, variables measured at different time points should be given exactly the same name, except for a (short) suffix.</p>
+<p>Given that the dataset is in a wide format (see <a href="#wide-or-long-format">Wide or long format?</a>), variables measured at different time points should be given exactly the same name, except for a (short) suffix.</p>
 <p>Bad example: <code>Hba1c_at_baseline</code>, <code>hba1c_at_3month_followup</code>, <code>hba1c_12_mon_fu</code></p>
 <p>Good example: <code>hba1c_0</code>, <code>hba1c_3m</code>, <code>hba1c_12m</code></p>
 <p>If you have a <a href="#wide-or-long-format">long</a> format for this kind of data, then the <code>hba1c</code> data should consist of one variable with the actual <code>hba1c</code> levels and another (<code>time</code>) with values such as 0, 3, 12 for each observation.</p>
 </section>
-</section>
-<section id="do-not-include-explanations-of-codes-in-the-variable-name" class="level2" data-number="3.9">
-<h2 data-number="3.9" class="anchored" data-anchor-id="do-not-include-explanations-of-codes-in-the-variable-name"><span class="header-section-number">3.9</span> Do not include explanations of codes in the variable name</h2>
+<section id="do-not-include-explanations-of-codes-in-the-variable-name" class="level3" data-number="3.8.6">
+<h3 data-number="3.8.6" class="anchored" data-anchor-id="do-not-include-explanations-of-codes-in-the-variable-name"><span class="header-section-number">3.8.6</span> Do not include explanations of codes in the variable name</h3>
 <p>Bad example: <code>diabetes_1_yes_0_no</code></p>
 <p>An even worse example: <code>Type of primary event: 1= IS; 2=ICH; 3=SE; 4: Bleeding BARC 3a,b,c or 5; 5: All cause of death</code></p>
 <p>Good example: <code>diabetes</code></p>
 <p>Another good example: <code>type_primary_event</code></p>
 </section>
-<section id="wide-or-long-format" class="level2" data-number="3.10">
-<h2 data-number="3.10" class="anchored" data-anchor-id="wide-or-long-format"><span class="header-section-number">3.10</span> Wide or long format?</h2>
-<p>Many datasets consists of data points from one measurement period, and the basic structure can be a fairly simple “rectangular” set of data. It is however also common with datasets where <em>time</em> is a fundamental variable. Follow-up of patients makes it necessary to have data on patients from baseline, from 3 months, 12 monts and possibly later than that. The structure in such cases has to take these different times into account, and there are basically two ways to do so: <em>wide</em> and <em>long</em> formats.</p>
+</section>
+<section id="wide-or-long-format" class="level2" data-number="3.9">
+<h2 data-number="3.9" class="anchored" data-anchor-id="wide-or-long-format"><span class="header-section-number">3.9</span> Wide or long format?</h2>
+<p>Many datasets consist of data points from one measurement period, and the basic structure can be a fairly simple “rectangular” set of data. It is however also common with datasets where <em>time</em> is a fundamental variable. Follow-up of patients makes it necessary to have data on patients from baseline, from 3 months, 12 months and possibly later than that. The structure in such cases has to take these different times into account, and there are basically two ways to do so: <em>wide</em> and <em>long</em> formats.</p>
 <p>There is no single correct structure for such data, it can even be necessary to have both structures in parallel due to the details for your software. As a consequence, switching from one format to the other is a common task. It can however be quite demanding, so it could be wise to consult a statistician when the need arises.</p>
 <p>Naturally this also applies for other cases where there is some repetition of similar measurements: different places, different parts of the body etc.</p>
 <p>Data from such instances in time can also be stored in different ways:</p>
@@ -934,8 +934,8 @@ ul.task-list li input[type="checkbox"] {
 <li>With all the observations in one single file</li>
 </ul>
 <p>If the structure is one of the two first you will probably have to join the parts together sooner or later. Such joining is described in <a href="../sections/06-miscellaneous.html#data-on-the-same-individuals-in-more-than-one-place">Data on the same individuals…</a>.</p>
-<section id="wide-format" class="level3" data-number="3.10.1">
-<h3 data-number="3.10.1" class="anchored" data-anchor-id="wide-format"><span class="header-section-number">3.10.1</span> Wide format</h3>
+<section id="wide-format" class="level3" data-number="3.9.1">
+<h3 data-number="3.9.1" class="anchored" data-anchor-id="wide-format"><span class="header-section-number">3.9.1</span> Wide format</h3>
 <p>Here the basic observation is one “individual”: one row per individual, several variables for each timepoint.</p>
 <p>Example:</p>
 <table class="caption-top table">
@@ -966,8 +966,8 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 </section>
-<section id="long-format" class="level3" data-number="3.10.2">
-<h3 data-number="3.10.2" class="anchored" data-anchor-id="long-format"><span class="header-section-number">3.10.2</span> Long format</h3>
+<section id="long-format" class="level3" data-number="3.9.2">
+<h3 data-number="3.9.2" class="anchored" data-anchor-id="long-format"><span class="header-section-number">3.9.2</span> Long format</h3>
 <p>The basic observation in such a structure is the combination of individual <em>and</em> timepoint. Then there is one row for each such combination, resulting in several rows for each individual.</p>
 <p>Example:</p>
 <table class="caption-top table">

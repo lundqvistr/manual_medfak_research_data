@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-f96d2219453da0876632d9fd1d208777.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-fd437c11ef914449285a5c26e0daa494.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -332,8 +332,8 @@ Min (RL) tanke här är att ge förslag på hur filinformation ska sparas ner om
 <p>For string variables, there is no specific code for a missing value, it is simply shown as an empty cell. You <em>can</em> define missing values for string variables, but it is not that common. A more common approach is to convert categorical string variables into numeric ones (see e g <code>Transform/Automatic Recode</code>) followed by defining numerical values as user missing.</p>
 <p>Another issue is the way SPSS treats missing values in assignments:</p>
 <ul>
-<li>Use of operators such as “+” for addition yield missing values when there are missing values: <code>COMPUTE sum=var1+var2.</code> gives a missing a value if one or both of <code>var1</code> and <code>var2</code> are missing.</li>
-<li>Use of functions such as <code>SUM</code> uses all non-missing values: <code>COMPUTE sum=SUM(var1, var2).</code> sums the content of <code>var1</code> and <code>var2</code> when one or both them are non-missing.</li>
+<li>Use of operators such as “+” for addition yield missing values when there are missing values: <code>COMPUTE sum=var1+var2.</code> gives a missing value if one or both of <code>var1</code> and <code>var2</code> are missing.</li>
+<li>Use of functions such as <code>SUM</code> uses all non-missing values: <code>COMPUTE sum=SUM(var1, var2).</code> sums the content of <code>var1</code> and <code>var2</code> when one or both of them are non-missing.</li>
 </ul>
 </section>
 <section id="codebook" class="level3" data-number="16.5.5">
@@ -343,10 +343,10 @@ Min (RL) tanke här är att ge förslag på hur filinformation ska sparas ner om
 </section>
 <section id="syntax-files" class="level3" data-number="16.5.6">
 <h3 data-number="16.5.6" class="anchored" data-anchor-id="syntax-files"><span class="header-section-number">16.5.6</span> Syntax files</h3>
-<p>The overall recommendation is that you use syntax for your processing. With time, you might learn how to write syntax directly for some commands. However, the easiest tool is usually the <code>Paste</code> button found in almost everywhere. So press <code>Paste</code> instead of <code>OK</code>. Often directly, sometimes after you have experimented with different versions by use of menus and the OK button, but after which you press the Paste button when you think you have come up with a more definite version.</p>
+<p>The overall recommendation is that you use syntax for your processing. With time, you might learn how to write syntax directly for some commands. However, the easiest tool is usually the <code>Paste</code> button found almost everywhere. So press <code>Paste</code> instead of <code>OK</code>. Often directly, sometimes after you have experimented with different versions by use of menus and the OK button, but after which you press the Paste button when you think you have come up with a more definite version.</p>
 <p>If you want to write syntax directly in the syntax file, the system should complete the name of the commands when you enter the first letters in the command. The same goes for subcommands beginning with <code>\</code>.</p>
 <p>The syntax files can also become quite large. As a way to split the commands into more manageable chunks, see <a href="../sections/10-syntax.html">Syntax/scripts/do files</a>, you can use a “master” syntax file to invoke sub files by <code>INSERT FILE</code> (for details, see the help documentation for <code>INSERT</code>). Another way is to have one file for reading the raw files, another for the cleaning, in which you invoke the previous file in the beginning with the <code>INSERT FILE</code> command.</p>
-<p>There are also often ways to write more compact syntax than what you get from use of <code>Paste</code>. An example is when you assign the same labels to a set of similar variables. It is of course possible to do this one variable at a time, but you can write <code>VALUE LABELS var1 var2 var 3 var4 1 'Yes' 2 'No'.</code> If the variables are located together as a block you can also use <code>VALUE LABELS var1 TO var4 1 'Yes' 2 'No'.</code> For details, read the <code>Help</code> files for that actual syntax command.</p>
+<p>There are also often ways to write more compact syntax than what you get from use of <code>Paste</code>. An example is when you assign the same labels to a set of similar variables. It is of course possible to do this one variable at a time, but you can write <code>VALUE LABELS var1 var2 var3 var4 1 'Yes' 2 'No'.</code> If the variables are located together as a block you can also use <code>VALUE LABELS var1 TO var4 1 'Yes' 2 'No'.</code> For details, read the <code>Help</code> files for that actual syntax command.</p>
 </section>
 <section id="help" class="level3" data-number="16.5.7">
 <h3 data-number="16.5.7" class="anchored" data-anchor-id="help"><span class="header-section-number">16.5.7</span> Help</h3>
