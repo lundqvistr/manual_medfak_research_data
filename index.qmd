@@ -4,8 +4,8 @@
 
 # Introduction
 
-Working as biostatisticians, we encounter data from many different projects across the medical field. We have have often seen examples
-of data files structured in ways that have made the work of research har , both for us and fot other researchers using them. Yet how to set up a good data structure is rarely covered in a basic biostatistics course, even though it is a fundamental part of data analysis.
+Working as biostatisticians, we encounter data from many different projects across the medical field. We have often seen examples
+of data files structured in ways that have made the work of research hard, both for us and for other researchers using them. Yet how to set up a good data structure is rarely covered in a basic biostatistics course, even though it is a fundamental part of data analysis.
 
 A PhD student at the start of their research career can't be expected to know how to structure a data file so that it stays useful for years to come. The student therefore depends on the supervisor and others in the project knowing enough about this, and on that knowledge being passed on early in the doctoral training. This is a fragile system.
 

@@ -10,7 +10,7 @@ long. There are however some more common problems:
 
 * Inconsistencies in naming variables can make coding and writing challenging 
 
-* Lack of documention of variable content and codes used can make calculations or
+* Lack of documentation of variable content and codes used can make calculations or
 creation of new derived variables more or less impossible 
 
 * Data structured in visually appealing format - parts of data placed in
@@ -36,7 +36,7 @@ centres involved, making the compilation of data challenging.
 
 | Concept/term | Intended meaning |
 |------------------------------------|------------------------------------|
-| `Individual` | Any kind of "basic unit": a person, an animal, an organization,... It does not necessarily denote a human, but the term *individual* will for the of simplicity be used throughout this document |
+| `Individual` | Any kind of "basic unit": a person, an animal, an organization,... It does not necessarily denote a human, but the term *individual* will for the sake of simplicity be used throughout this document |
 | `Observation` | Often called *record* or *case*, where there could be one observation or more for each individual |
 
 <!-- ? Andra begrepp som bör definieras? -->
@@ -112,7 +112,7 @@ id   stage
 2    3    
 3    2    
 
-When the dategories are mutually exclusive, there is only need for one
+When the categories are mutually exclusive, there is only need for one
 variable/column. When there can be more than one category, as when the
 question is "Which of the following medications have been prescribed?",
 this could be dealt with in several ways, see [Multiple
@@ -252,7 +252,7 @@ id   sex   age   birth_region   birth_municipality
 
 ## Variable names
 
-We recommend using a simple structure as it well works everywhere. Be
+We recommend using a simple structure as it works well everywhere. Be
 consistent.
 
 ### Use names in English
@@ -299,7 +299,7 @@ Good example: `respondent_status`
 ### Variables measured at different time points {#variables-measured-at-different-time-points}
 
 Given that the dataset is in a wide format (see [Wide or long
-format?](#wide-or-long-format), variables measured at different time
+format?](#wide-or-long-format)), variables measured at different time
 points should be given exactly the same name, except for a (short)
 suffix.
 
@@ -313,7 +313,7 @@ then the `hba1c` data should consist of one variable with the actual
 `hba1c` levels and another (`time`) with values such as 0, 3, 12 for
 each observation.
 
-## Do not include explanations of codes in the variable name
+### Do not include explanations of codes in the variable name
 
 Bad example: `diabetes_1_yes_0_no`
 
@@ -326,11 +326,11 @@ Another good example: `type_primary_event`
 
 ## Wide or long format? {#wide-or-long-format}
 
-Many datasets consists of data points from one measurement period, and
+Many datasets consist of data points from one measurement period, and
 the basic structure can be a fairly simple "rectangular" set of data. It
 is however also common with datasets where *time* is a fundamental
 variable. Follow-up of patients makes it necessary to have data on
-patients from baseline, from 3 months, 12 monts and possibly later than
+patients from baseline, from 3 months, 12 months and possibly later than
 that. The structure in such cases has to take these different times into
 account, and there are basically two ways to do so: *wide* and *long*
 formats.

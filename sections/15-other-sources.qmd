@@ -9,4 +9,4 @@
   Practice (Second Edition)](https://uk.sagepub.com/en-gb/eur/managing-and-sharing-research-data/book262873), SAGE
 * Collier, J. (2009), [Using SPSS Syntax: A Beginner's
 Guide](https://uk.sagepub.com/en-gb/eur/using-spss-syntax/book229167), SAGE
-* Long, J.S. (2009), [The Workflow of Data Analysis Using Stata](https://www.stata.com/bookstore/workflow-data-analysis-stata), Stata Press, Stata Press
+* Long, J.S. (2009), [The Workflow of Data Analysis Using Stata](https://www.stata.com/bookstore/workflow-data-analysis-stata), Stata Press

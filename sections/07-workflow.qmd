@@ -4,7 +4,7 @@
 
 It is easier to say how additions and changes should *not* be made:
 manual changes in the datafiles. Such changes seldom leave any trace,
-and it could become impossible to to understand what changes have been
+and it could become impossible to understand what changes have been
 made. A better approach is to use scripts/syntax. If scripts are not
 used, then all such changes should be clearly documented in a log book.
 

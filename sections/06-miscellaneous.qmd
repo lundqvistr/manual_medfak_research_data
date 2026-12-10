@@ -35,12 +35,12 @@ hesitate to consult a statistician.
 It is common to have datasets coming from other sources:
 Socialstyrelsen, other data bases and the like, where their export is
 done into files in formats you do not use yourself. For example are
-files from Socialstyrelsen often SAS files, and you might work wth SPSS,
+files from Socialstyrelsen often SAS files, and you might work with SPSS,
 Stata or R. Files of this kind can almost always be imported directly
 into your statistical software.
 
 There can still be problems depending on the structure in the files you
-receive. One common example is when a numeric variables such as dates
+receive. One common example is when numeric variables such as dates
 are formatted as "string" variables rather than numeric variables. Such
 variables can usually be converted into the format you need, but the
 time needed for such conversions can be quite demanding.
@@ -55,7 +55,7 @@ Another advice is to see if you can get the source to send files in both
 them to send SPSS, Stata or R data files. They can also always export
 data files into non-proprietary formats such as comma or tab-delimited
 files. You can always import such files yourself. In this process, you
-are usually able to control the finer details of the import, so even it
+are usually able to control the finer details of the import, so even if
 this could be seen as a rather laborious workaround, it can still take
 less time than converting variables *after* import.
 
@@ -80,7 +80,7 @@ to set up a good structure for the data later.
 
 ## The raw data file
 
-The original datafiles containg raw data should be kept raw, i.e.
+The original data files containing raw data should be kept raw, i.e.
 unchanged, preferably also in some other folder than cleaned files
 and/or files with new derived variables. Raw data files could also be
 write-protected as an extra countermeasure against possible errors.

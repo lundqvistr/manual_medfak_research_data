@@ -28,7 +28,7 @@ variables, be prepared to convert these to numerical ones.
 
 Categorical variables consist of markers for categories, such as age
 group. The codes used in such variables must be assigned explanations.
-The suggestions made for variables are valid or codes too: they should
+The suggestions made for variables are valid for codes too: they should
 be informative but not longer than needed. These codes are an important
 part of your [codebook](#create-and-maintain-a-codebook).
 
@@ -43,5 +43,5 @@ variables, codes used for missing values and other attributes of the
 variables in your dataset. There are routines in the software most
 commonly used to generate such codebooks, but it could also consist of
 an Excel file with one sheet containing explanations for variable names,
-another sheet with explanations of the codes used. A short example of a
-Excel code book is found in one of the appendices.
+another sheet with explanations of the codes used. A short example of an
+Excel codebook is found in one of the appendices.

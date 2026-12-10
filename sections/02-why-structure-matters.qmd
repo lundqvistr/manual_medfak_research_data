@@ -24,7 +24,7 @@ good structure simplifies finding and correcting these errors.
 
 Many research projects have an afterlife. After some years, you might
 yourself want to do a follow-up study: what are the long-term effects?
-There could be other researchers interested to make such a followup. A
+There could be other researchers interested to make such a follow-up. A
 supervisor might want to put previously collected data in the hands of
 new PhD students. You could be contacted by other researchers who are
 interested in your work, ending in a new joint project. In all those and
@@ -44,7 +44,7 @@ When research projects have reached their final days, many just wither
 away. Given the resources spent, this seems as a poor outcome. It is
 both a matter of making it possible to wake projects for future research
 and part of making the research efforts transparent. The latter could
-simply be seen as an important part of maintaining the publics' trust in
+simply be seen as an important part of maintaining the public's trust in
 the scientific community. So the research data should eventually be
 stored and archived in a manner that makes it possible to dig up even
 previously buried projects.
