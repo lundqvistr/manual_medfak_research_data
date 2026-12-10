@@ -8,7 +8,7 @@ One example is the way Socialstyrelsen delivers data. The following is from LISA
 
 ![Sheet 1: Tabeller, an overall list of files delivered](images/sos_codebook_1.png)
 
-The second sheet contains details abour variables:
+The second sheet contains details about the variables:
 
 ![Sheet 2: Variabler, an list of variables in all files delivered](images/sos_codebook_2.png)
 
