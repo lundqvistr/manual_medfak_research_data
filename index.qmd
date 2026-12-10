@@ -377,12 +377,12 @@ id   sex   age   birth_region   birth_municipality
 2    m     38    25             C 
 3    m     42    24             B
 
-# Variable names
+## Variable names
 
 We recommend using a simple structure as it well works everywhere. Be
 consistent.
 
-## Use names in English
+### Use names in English
 
 * Do not use diacritics such as *å*, *ä*, *ö* or the like in variable
   names
@@ -391,7 +391,7 @@ Bad example: `Åtgärd`
 
 Good example: `treatment`
 
-## Separate parts in names with an underscore ("\_")
+### Separate parts in names with an underscore ("\_")
 
 * Do not use spaces, dots (".") or upper case letters to separate
   parts
@@ -404,7 +404,7 @@ An even better example: `cv_type`
 
 Use of underscore is often called "snake_case".
 
-## Keep your variable names short
+### Keep your variable names short
 
 Name variables so that the names provide a sufficiently clear
 description of the content. They do not have to be exhaustive. Short and
@@ -414,16 +414,123 @@ Bad example: `type_of_primary_cardiovascular_event`
 
 Good example: `cv_type`
 
-## Use only lower case letters
+### Use only lower case letters
+## Multiple response {#multiple-response}
 
-* Do not begin variable names with upper case letters
-* Do not use names with mixed cases ("CamelCase")
+One fairly common type of data which needs extra attention is when there
+could be more than one answer, as for example to the question *Which of
+the following medicines have been prescribed during the last year? One
+or more alternatives can be marked* followed by possible alternatives
+such as "substance A", "substance B" and so on.
 
-Bad example: `RespondentStatus`
+This kind of data can be dealt with in more than one way:
 
-Good example: `respondent_status`
+### Only a few combinations, mostly only one of the alternative is chosen
 
-## Do not include explanations of codes in the variable name
+One single variable, combinations are entered as more than one code: 
+
+id   medicine 
+---  --------- 
+1    a 
+2    a 
+3    b 
+4    ab 
+5    c
+
+This is technically possible, but not recommended. One common
+consequence is that there could be many different combinations, making
+it difficult to effectively summarize the variable..
+
+### Many possible combinations
+
+One column/variable for each alternative, where each alternative is a
+binary variable either with 0's and 1's or simply 1's: 
+
+id   med_1   med_2   med_3 
+---  ------  ------  ------ 
+1    1       0       0 
+2    1       0       0
+3    0       1       0 
+4    1       1       0 
+5    0       0       1
+
+This is usually the best approach, both because the data can easily be
+summarized and because all information is available and fairly
+strightforward to set up into other formats.
+## Create and maintain a codebook {#create-and-maintain-a-codebook}
+
+A codebook describes the contents, structure, and layout of a data
+collection. More specifically explanations of variables, units for
+measurement variables, explanation of codes used in categorical
+variables, codes used for missing values and other attributes of the
+variables in your dataset. There are routines in the software most
+commonly used to generate such codebooks, but it could also consist of
+an Excel file with one sheet containing explanations for variable names,
+another sheet with explanations of the codes used. A short example of a
+Excel code book is found in one of the appendices.
+
+## Wide or long format? {#wide-or-long-format}
+
+Many datasets consists of data points from one measurement period, and
+the basic structure can be a fairly simple "rectangular" set of data. It
+is however also common with datasets where *time* is a fundamental
+variable. Follow-up of patients makes it necessary to have data on
+patients from baseline, from 3 months, 12 monts and possibly later than
+that. The structure in such cases has to take these different times into
+account, and there are basically two ways to do so: *wide* and *long*
+formats.
+
+There is no single correct structure for such data, it can even be
+necessary to have both structures in parallel due to the details for
+your software. As a consequence, switching from one format to the other
+is a common task. It can however be quite demanding, so it could be wise
+to consult a statistician when the need arises.
+
+Naturally this also applies for other cases where there is some
+repetition of similar measurements: different places, different parts of
+the body etc.
+
+Data from such instances in time can also be stored in different ways: 
+
+* As one file for each point in time 
+* As different worksheets in the same spreadsheet 
+* With all the observations in one single file
+
+If the structure is one of the two first you will probably have to join
+the parts together sooner or later. Such joining is described in [Data
+on the same individuals...](#data-on-the-same-individuals-in-more-than-one-place).
+
+### Wide format
+
+Here the basic observation is one "individual": one row per individual,
+several variables for each timepoint.
+
+Example:
+
+id   sex   hba1c_1   hba1c_2   hba1c_3 
+---  ----  --------  --------  --------
+1    m     34        36        38      
+2    m     32        32        33      
+
+## Long format
+
+The basic observation in such a structure is the combination of
+individual *and* timepoint. Then there is one row for each such
+combination, resulting in several rows for each individual.
+
+Example:
+
+id   sex   hba1c   time 
+---  ----  ------  -----
+1    m     34      1    
+1    m     36      2    
+1    m     38      3    
+2    f     32      1    
+2    f     32      2    
+2    f     33      3   
+
+
+### Do not include explanations of codes in the variable name
 
 Bad example: `diabetes_1_yes_0_no`
 
@@ -487,119 +594,6 @@ then the `hba1c` data should consist of one variable with the actual
 `hba1c` levels and another (`time`) with values such as 0, 3, 12 for
 each observation.
 
-## Multiple response {#multiple-response}
-
-One fairly common type of data which needs extra attention is when there
-could be more than one answer, as for example to the question *Which of
-the following medicines have been prescribed during the last year? One
-or more alternatives can be marked* followed by possible alternatives
-such as "substance A", "substance B" and so on.
-
-This kind of data can be dealt with in more than one way:
-
-### Only a few combinations, mostly only one of the alternative is chosen
-
-One single variable, combinations are entered as more than one code: 
-
-id   medicine 
----  --------- 
-1    a 
-2    a 
-3    b 
-4    ab 
-5    c
-
-This is technically possible, but not recommended. One common
-consequence is that there could be many different combinations, making
-it difficult to effectively summarize the variable..
-
-### Many possible combinations
-
-One column/variable for each alternative, where each alternative is a
-binary variable either with 0's and 1's or simply 1's: 
-
-id   med_1   med_2   med_3 
----  ------  ------  ------ 
-1    1       0       0 
-2    1       0       0
-3    0       1       0 
-4    1       1       0 
-5    0       0       1
-
-This is usually the best approach, both because the data can easily be
-summarized and because all information is available and fairly
-strightforward to set up into other formats.
-## Create and maintain a codebook {#create-and-maintain-a-codebook}
-
-A codebook describes the contents, structure, and layout of a data
-collection. More specifically explanations of variables, units for
-measurement variables, explanation of codes used in categorical
-variables, codes used for missing values and other attributes of the
-variables in your dataset. There are routines in the software most
-commonly used to generate such codebooks, but it could also consist of
-an Excel file with one sheet containing explanations for variable names,
-another sheet with explanations of the codes used. A short example of a
-Excel code book is found in one of the appendices.
-
-# Wide or long format? {#wide-or-long-format}
-
-Many datasets consists of data points from one measurement period, and
-the basic structure can be a fairly simple "rectangular" set of data. It
-is however also common with datasets where *time* is a fundamental
-variable. Follow-up of patients makes it necessary to have data on
-patients from baseline, from 3 months, 12 monts and possibly later than
-that. The structure in such cases has to take these different times into
-account, and there are basically two ways to do so: *wide* and *long*
-formats.
-
-There is no single correct structure for such data, it can even be
-necessary to have both structures in parallel due to the details for
-your software. As a consequence, switching from one format to the other
-is a common task. It can however be quite demanding, so it could be wise
-to consult a statistician when the need arises.
-
-Naturally this also applies for other cases where there is some
-repetition of similar measurements: different places, different parts of
-the body etc.
-
-Data from such instances in time can also be stored in different ways: 
-
-* As one file for each point in time 
-* As different worksheets in the same spreadsheet 
-* With all the observations in one single file
-
-If the structure is one of the two first you will probably have to join
-the parts together sooner or later. Such joining is described in [Data
-on the same individuals...](#data-on-the-same-individuals-in-more-than-one-place).
-
-## Wide format
-
-Here the basic observation is one "individual": one row per individual,
-several variables for each timepoint.
-
-Example:
-
-id   sex   hba1c_1   hba1c_2   hba1c_3 
----  ----  --------  --------  --------
-1    m     34        36        38      
-2    m     32        32        33      
-
-## Long format
-
-The basic observation in such a structure is the combination of
-individual *and* timepoint. Then there is one row for each such
-combination, resulting in several rows for each individual.
-
-Example:
-
-id   sex   hba1c   time 
----  ----  ------  -----
-1    m     34      1    
-1    m     36      2    
-1    m     38      3    
-2    f     32      1    
-2    f     32      2    
-2    f     33      3    
 
 # Missing values {#missing-values}
 
@@ -765,7 +759,7 @@ a small problem, and one that you can solve in the later stages of the
 process when there are files you clearly do not need anymore.
 
 
-# long or wide of data
+# Advice for manual of data
 
 The recommendations made in this document are meant to be valid for any
 kind of data, irrespective of whether the source is someone else or if
