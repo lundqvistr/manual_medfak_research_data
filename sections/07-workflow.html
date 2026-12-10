@@ -6,9 +6,8 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Statistikernätverket Forum Norr">
 
-<title>losa_ideer – Manual for dealing with data in research projects</title>
+<title>7&nbsp; Work flow – Manual for dealing with data in research projects</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -30,24 +29,26 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-cb61c712ca1a7fe70a83faed8e4da2d7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../sections/08-manual-entry.html" rel="next">
+<link href="../sections/06-miscellaneous.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-f96d2219453da0876632d9fd1d208777.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -88,9 +89,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item">
-      Manual for dealing with data in research projects
-      </li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../sections/07-workflow.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Work flow</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -105,7 +104,7 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">Manual for dealing with data in research projects</a> 
+      <a href="../">Manual for dealing with data in research projects</a> 
     </div>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
@@ -113,39 +112,138 @@ ul.task-list li input[type="checkbox"] {
         <div id="quarto-search" class="" title="Search"></div>
         </div>
         </div>
-    <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#lösa-idéer-och-frågor" id="toc-lösa-idéer-och-frågor" class="nav-link active" data-scroll-target="#lösa-idéer-och-frågor"><span class="header-section-number">1</span> Lösa idéer och frågor</a>
-  <ul class="collapse">
-  <li><a href="#teknisktinnehåll" id="toc-teknisktinnehåll" class="nav-link" data-scroll-target="#teknisktinnehåll"><span class="header-section-number">1.1</span> Tekniskt/innehåll/…</a></li>
-  <li><a href="#hur-paketera-organisera-sprida" id="toc-hur-paketera-organisera-sprida" class="nav-link" data-scroll-target="#hur-paketera-organisera-sprida"><span class="header-section-number">1.2</span> Hur paketera, organisera, sprida?</a></li>
-  </ul></li>
-  </ul>
-</nav>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Work in progress; suggested titles Umuverse; Tidy data at umu</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/02-why-structure-matters.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Why is a good structure in research data so important?</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/03-principles.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Principles for data file organization</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/04-documentation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Documentation of variables and codes</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/05-missing-values.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Missing values</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/06-miscellaneous.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Miscellaneous</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/07-workflow.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Work flow</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/08-manual-entry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Advice for manual of data</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/09-consistency.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Consistency again</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/10-syntax.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Syntax/scripts/do files</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/11-closing-project.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">When the project is about to be closed?</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/12-final-warnings.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Some final warnings</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/13-support.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Other support at UMU</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/14-references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">References</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/15-other-sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Other sources</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/16-appendices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Appendices</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/17-not-covered.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Related topics not covered in detail</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#how-should-additions-and-corrections-to-data-files-be-made" id="toc-how-should-additions-and-corrections-to-data-files-be-made" class="nav-link active" data-scroll-target="#how-should-additions-and-corrections-to-data-files-be-made"><span class="header-section-number">7.1</span> How should additions and corrections to data files be made?</a></li>
+  <li><a href="#backup" id="toc-backup" class="nav-link" data-scroll-target="#backup"><span class="header-section-number">7.2</span> Backup</a></li>
+  <li><a href="#version-control" id="toc-version-control" class="nav-link" data-scroll-target="#version-control"><span class="header-section-number">7.3</span> Version control</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
+<h1 class="title"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Work flow</span></h1>
 </div>
 
 
 
 <div class="quarto-title-meta">
 
-    <div>
-    <div class="quarto-title-meta-heading">Author</div>
-    <div class="quarto-title-meta-contents">
-             <p><a href="https://canvas.umu.se/courses/2600">Statistikernätverket Forum Norr</a> </p>
-          </div>
-  </div>
     
   
     
@@ -156,41 +254,20 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="lösa-idéer-och-frågor" class="level1" data-number="1">
-<h1 data-number="1"><span class="header-section-number">1</span> Lösa idéer och frågor</h1>
-<section id="teknisktinnehåll" class="level2" data-number="1.1">
-<h2 data-number="1.1" class="anchored" data-anchor-id="teknisktinnehåll"><span class="header-section-number">1.1</span> Tekniskt/innehåll/…</h2>
-<ul>
-<li>Nu är det många numrerade avsnitt som är rätt tunna, med lite text. Ska avsnittsindelning göras så attfler delar förs ihop till huvudavsnitt?</li>
-<li>Exemplet undet “Each row corresponds to one observation” är väl exempel på något annat?
-<ul>
-<li>Ändrat till “Each cell contain only one value”</li>
-</ul></li>
-<li>Skrivning om data som a changing entity under “Examples of common problems”, hör det hit? Vari ligger problemet?</li>
-<li>Avsnittet om consistency under “Principles…” ser inklämt ut. Hur ska det lyftas fram? Med en egen rubrik? Det kanske räcker med det som finns under “Variable names”, där det kanske ska lyftas fram?</li>
-<li>Kodbok Excel? Ska vi snyta ihop något eget, eller knycka WLeveransrapport” från LISA? Den senare har laddats upp hit.</li>
-<li>Tid, hur räkna? Månader inte bra, kalenderår tveksamt. Dagar? Decimalår?
-<ul>
-<li>Hör det hit? Är inte det mer av en beskrivning hur bearbetning ska göras? Förslag: ta inte med det, utan ta med ett avsnitt om datum/tid i delen om “manual entry”.</li>
-</ul></li>
-</ul>
+<section id="how-should-additions-and-corrections-to-data-files-be-made" class="level2" data-number="7.1">
+<h2 data-number="7.1" class="anchored" data-anchor-id="how-should-additions-and-corrections-to-data-files-be-made"><span class="header-section-number">7.1</span> How should additions and corrections to data files be made?</h2>
+<p>It is easier to say how additions and changes should <em>not</em> be made: manual changes in the datafiles. Such changes seldom leave any trace, and it could become impossible to to understand what changes have been made. A better approach is to use scripts/syntax. If scripts are not used, then all such changes should be clearly documented in a log book.</p>
+<p>Changes should also be made in new copies of the file rather than keeping one single file, see <a href="#version-control">Version control</a>.</p>
 </section>
-<section id="hur-paketera-organisera-sprida" class="level2" data-number="1.2">
-<h2 data-number="1.2" class="anchored" data-anchor-id="hur-paketera-organisera-sprida"><span class="header-section-number">1.2</span> Hur paketera, organisera, sprida?</h2>
-<ul>
-<li>Vilka är inblandade vid UMU, vilka kan tänkas vara intresserade och eventuellt ha förslag och synpunkter?
-<ul>
-<li>KlinForsk Norr, Anne-Marie Fors Connolly</li>
-<li>T10: Julia Otten, Marcus Schnitt-Egenolf…</li>
-<li>Doktorander? Eller ska det bli indirekt, via handledare, fakultet,…</li>
-<li>Finns det forum/kanal för handledare? Handledarutbildning?</li>
-<li>Biblioteket? Vem?</li>
-</ul></li>
-<li>Behöver regioner komma med på något sätt? Inte alls givet.</li>
-</ul>
+<section id="backup" class="level2" data-number="7.2">
+<h2 data-number="7.2" class="anchored" data-anchor-id="backup"><span class="header-section-number">7.2</span> Backup</h2>
+<p>Backup is important. The simple solution is to store all files at secure servers made available where you work. If such resources are not available or if you for some other reason want to set up backup procedures yourself, make sure backup is done systematically and with regular intervals.</p>
+</section>
+<section id="version-control" class="level2" data-number="7.3">
+<h2 data-number="7.3" class="anchored" data-anchor-id="version-control"><span class="header-section-number">7.3</span> Version control</h2>
+<p>There are systems available for version control, e.g.&nbsp;“git” or “github”, which are particularly suitable for R users. However, for users of other systems, git may not provide a smooth workflow, so other alternatives should be used. A simple solution is to add the current date in the file names whenever a change is made. In that way, you might perhaps end up with many different but similar versions of the files. However, that is a small problem, and one that you can solve in the later stages of the process when there are files you clearly do not need anymore.</p>
 
 
-</section>
 </section>
 
 </main> <!-- /main -->
@@ -670,6 +747,18 @@ ul.task-list li input[type="checkbox"] {
   <script type="application/javascript">
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../sections/06-miscellaneous.html" class="pagination-link" aria-label="Miscellaneous">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Miscellaneous</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../sections/08-manual-entry.html" class="pagination-link" aria-label="Advice for manual of data">
+        <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Advice for manual of data</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
 </div> <!-- /content -->
 
 
