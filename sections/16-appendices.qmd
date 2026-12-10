@@ -14,7 +14,7 @@ The second sheet contains details abour variables:
 
 The third sheet lists explanations of codes used:
 
-![Sheet 3: Tabeller, an overall list of files delivered](images/sos_codebook_3.png)
+![Sheet 3: Metadata, an overall list of files delivered](images/sos_codebook_3.png)
 
 This could of course be explanded with details such as units for measurements or other relevant information about the dataset.
 
