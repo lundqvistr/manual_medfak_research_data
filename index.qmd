@@ -415,6 +415,14 @@ Bad example: `type_of_primary_cardiovascular_event`
 Good example: `cv_type`
 
 ### Use only lower case letters
+
+* Do not begin variable names with upper case letters
+* Do not use names with mixed cases ("CamelCase")
+
+Bad example: `RespondentStatus`
+
+Good example: `respondent_status`
+
 ## Multiple response {#multiple-response}
 
 One fairly common type of data which needs extra attention is when there
