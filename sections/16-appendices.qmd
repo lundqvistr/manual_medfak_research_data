@@ -10,11 +10,11 @@ One example is the way Socialstyrelsen delivers data. The following is from LISA
 
 The second sheet contains details about the variables:
 
-![Sheet 2: Variabler, an list of variables in all files delivered](/images/sos_codebook_2.png)
+![Sheet 2: Variabler, a list of variables in all files delivered](/images/sos_codebook_2.png)
 
 The third sheet lists explanations of codes used:
 
-![Sheet 3: Metadata, an overall list of files delivered](/images/sos_codebook_3.png)
+![Sheet 3: Metadata, a list of codes used](/images/sos_codebook_3.png)
 
 This could of course be explanded with details such as units for measurements or other relevant information about the dataset.
 
