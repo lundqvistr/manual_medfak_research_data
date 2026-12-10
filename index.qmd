@@ -1,49 +1,27 @@
 ::: {.callout-important}
-## Work in progress
+## Work in progress; suggested titles Umuverse; Tidy data at umu
 :::
 
 # Introduction
 
-The authors of the present document work as biostatisticians where we
-encounter data from many different projects. We have seen many examples
-of data files structured in ways that have been demanding for both
-ourselves and the final users. Usually, a typical basic course of
-biostatistics does not cover the aspects we aim at here, namely how to
-set up a good data structure, despite this being a fundamental part of
-analysing data.
+Working as biostatisticians, we encounter data from many different projects across the medical field. We have have often seen examples
+of data files structured in ways that have made the work of research har , both for us and fot other researchers using them. Yet how to set up a good data structure is rarely covered in a basic biostatistics course, even though it is a fundamental part of data analysis.
 
-A PhD student who has only recently begun his or her research career
-cannot be expected to know how to structure a data file in a way that
-facilitates research on the data for many years to come. Thus, the
-student is therefore dependent on their supervisor and others involved
-having sufficient knowledge in this area, and also on that knowledge
-being effectively communicated early in the doctoral training. This is a
-fragile system.
+A PhD student at the start of their research career can't be expected to know how to structure a data file so that it stays useful for years to come. The student therefore depends on the supervisor and others in the project knowing enough about this, and on that knowledge being passed on early in the doctoral training. This is a fragile system.
 
-Our hope is that this document will offer useful guidance on how to
-avoid issues related to data management, analysis, and archiving,
-facilitating work for all researchers/staff involved, both during and
-after the course of the research project. We also hope that if the
-recommendations are followed in a broader context at the medical faculty
-at UMU, this will simplify collaboration across research groups.
-Ultimately, the goal is to increase the quality of the research.
 
-It should be noted that the entire document is to be regarded as a "Work in progress". It will evolve, hopefully with input from yourself and other readers.
-
-# What is this document?
+## What is this document?
 
 This document is intended as a template for how to structure research
-data files at the Medical faculty of Umeå University.
+data files at the Medical faculty of Umeå University. We hope it will help researchers and staff avoid problems with data management, analysis and archiving, both during a project and after it ends. If the recommendations are adopted widely across the faculty, they should also make it easier for research groups to collaborate.
+Ultimately, the goal is to increase the quality of the research.
 
 The recommendations made here are valid and relevant for projects
 especially in their beginning stages. Having well-designed structures
 from the outset will usually not increase the total amount of time and
 resources spent on data management, but rather simplify subsequent work.
 
-In case you are not involved in medical research, we still hope that the
-suggestions made here are relevant to you. After all, even though there
-are many fields in science, there are also many common tasks in the
-analysis of the data.
+If you work outside medical research, we hope you will still find the suggestions useful. Research fields differ, but many of the tasks involved in analysing data are the same.
 
 We do not claim that the suggestions made here are the only possible
 ways to work or the unequivocally "best" ways. We do however claim that
@@ -51,7 +29,9 @@ the approach suggested is simple enough to use in most or even all
 research projects, and that adherence to the suggestions can be expected
 to make your life in research smoother.
 
-# For whom is this document written?
+It should be noted that the document is a "Work in progress". It will evolve, hopefully with input from yourself and other readers.
+
+## For whom is this document written?
 
 The primary audience is of course those new in research, such as PhD
 students. There are however others involved which also could make use of
@@ -62,7 +42,7 @@ used by supervisors to ease the way for their students. So the targeted
 audience is a general one: staff in any way involved in research - PhD
 students, supervisors,... - inexperienced and experienced alike.
 
-# The scope for this document
+## The scope for this document
 
 A very short description of a typical research process, at least the
 quantitative type we are focusing on here, is the following figure:
@@ -72,8 +52,6 @@ graph LR
   A(Raw data, keep unchanged) -->|Cleaning, <br/>preferably <br/>with scripts| B(Study file)
   B --> |Analysis| C(Results)     
 ```
-
-
 
 Eller detta?
 
@@ -91,7 +69,7 @@ file", i.e. the analysis part is not covered.
 There are of course projects where there is only one kind of data
 source, either only data from others or only manually entered data, but
 the description is meant to cover the following steps:
-
+[Måste uppdateras]
 * Import of data
 * Cleaning
 * Matching data in more than one file into one single file
@@ -101,7 +79,7 @@ To be more precise, procedures for import, cleaning and matching will
 *not* be covered, but rather steps you can take to make the work in all
 of them a lot smoother. Manual entry however will be covered.
 
-# For what kind of data is this document written?
+## For what kind of data is this document written?
 
 Data is stored in different forms and for different purposes. Some forms
 are suited for tasks such as *follow-up of individual patients* in their
@@ -119,6 +97,23 @@ concerned with this latter use.
 Further, the data considered is of the kind usually referred to as
 *quantitative*. Considerations for the structure in qualitative data
 must be found elsewhere.
+
+## What aspects are *not* covered in this document?
+Several topics are closely related to data management but fall outside
+the scope of this document. They are either covered by legal frameworks
+and local routines that differ between organizations, or are already well
+described by others, such as the university library. Instead, we focus on
+the practical work with your own data files. The topics below are
+described briefly, with links to further information, in the appendix
+[Related topics not covered in detail](#not-covered).
+
+* The structure for arranging data files and folders
+* Anonymous or pseudonymized data
+* FAIR data
+* Storage of data
+* Data management plans
+* Archiving
+* Manuals for particular software systems
 
 # Why is a good structure in research data so important?
 
@@ -182,95 +177,6 @@ medical research. It is also an area where both practical and legal
 issues have to be considered, so it is often necessary to consult legal
 and technical staff.
 
-# What aspects are *not* covered in this document?
-
-## The structure of data files and folders
-
-A structured approach to storage of data and other documents in a
-research project is of course important. However, the level in this
-document is on a somewhat lower level with a focus on more practical
-aspects of data management. A good source for more details on structures
-on the higher level is an 
-[article](https://lakartidningen.se/klinik-och-vetenskap-1/2013/02/att-strukturera-och-dokumentera-forskningsprojekt/) by Eloranta et al, as well as information at the [UMU library
-web](https://www.umu.se/bibliotek/forskningsdata/samla-och-organisera/).
-
-## Anonymous or pseudonymized data
-
-In most research involving humans, issues of integrity and handling data
-on individuals securely are important. At the same time, the subjects
-are unique individuals, and some way of keeping track of everyone is
-needed. It has become common to use some *key*, an identifying variable.
-
-Procedures and legal frameworks for dealing with these issues are mostly
-general, but the local implementation is often specific to the actual
-organization. So in this document the choice has been not to cover these
-issues but rather to refer to frameworks which should be at place where
-you work.
-
-## FAIR data
-
-The concept of FAIR data (Findable, Accessible, Interoperable and
-Reusable) has been discussed during the last decade. As the [GO
-FAIR](https://www.go-fair.org) network describes the ambitions: 
-
-> The ultimate goal of FAIR is to optimise the reuse of data. To achieve this,
-metadata and data should be well-described so that they can be
-replicated and/or combined in different settings.
-
-The focus is on systems and structures to make data available and is
-part of a "movement" emphasizing "open data" and open science". This
-implies a focus on both legal and practical arrangements - repositories,
-identifiers for data,... - and are as such commendable. The suggestions
-put forward in this document certainly are in line with the suggestions
-made by the GO FAIR network. However, we limit the scope for this
-document to more direct suggestions for how you should work with your
-own datasets to simplify your research life. The possible extension into
-making research data comply to the FAIR principles is covered by
-university libraries, see for example [UMU: Research
-data](https://www.umu.se/bibliotek/forskningsdata). The recommendations
-made here should make this process smoother.
-
-## Storage of data
-
-Researchers and students involved in the kind of research we have
-focused upon here are active in different organizational settings:
-mainly within universities, mainly in clinical work or mixtures of the
-two, within a smaller group or with a multicentre approach spanning an
-entire country or even several countries. Depending on the organization
-you find yourself in, there are hopefully structures in place for
-storing your research data in a secure way. However, the practical
-arrangements are so different that it is not possible to provide any
-specific suggestions here.
-
-## Data management plans
-
-The concept of data management plans (DMP) has become emphasized in many
-contexts. Funding agencies increasingly require that applications
-contain such DMP's. The basic idea is that a DMP should provide
-information on how research data is managed throughout the project, and
-the purpose is to ensure that data is handled securely, legally and
-ethically. A good source is [Checklist for data management
-plans](https://snd.se/en/resources/checklist-data-management-plans)
-provided by [the Swedish National Data Service
-(SND)](https://snd.se/en).
-
-## Archiving
-
-There are legal requirements for the archiving of completed research
-projects: *what*, *how*, *for how long* are typical questions.
-Universities and health care providers have their own implementations
-for the procedures involved.
-
-## Manuals for particular software systems
-
-Software used for statistical analyses encompass a range of systems,
-from spreadsheets to more comprehensive systems specifically designed
-for statistics. There is a lot of material for almost any software, such
-as style guides or more technical details for how the system should be
-used. The scope for this document is however a general one, so the main
-text will not cover details for any particular system. There are however
-some software-specific notes for some of the aspects covered in the main
-text in the [Appendices](#appendices).
 
 # Principles for data file organization
 
@@ -345,18 +251,13 @@ easier is however not that many. Some general recommendations:
 * Let each row correspond to one observation 
 * Let all variables in the dataset have the same
 unit of observation 
-  [Den här skrivningen känns svår. Räcker det med att skriva
-det som kommer efter? förklara vad som menas. Handlar detta om att data
-kan organiseras i flera "tabeller", ex en med "basic charcteristics" och
-en rad per skalle, och en annan med flera rader per skalle? Det är i
-alla fall ett av Wickhams förslag.]{.mark} 
 * Let each cell contain only a single value
 
 In the following examples, there are often combinations of flaws, not
 just the ones mentioned in the header. Especially important are the
 missing cells, see [Missing values](#missing-values).
 
-## Each column corresponds to one variable in the dataset
+### Each column corresponds to one variable in the dataset
 
 Bad example
 
@@ -425,7 +326,7 @@ id    time   sex   age   hba1c
       2                  29    
 2     1      m     38    33    
       2                  30    
-3     1      m     38    31    
+3     1      m     42    31    
       2                  32    
 
 A better example
@@ -436,12 +337,74 @@ id   time   sex   age   hba1c
 1    2      f     34    29    
 2    1      m     38    33    
 2    2      m     38    30    
-3    1      m     38    31    
-3    2      m     38    32    
+3    1      m     42    31    
+3    2      m     42    32    
 
 If the unit of observation is a unique combination of more than one
 variable, such as here with `id` and  `time`, then all cells should be filled
 with the correct content.
+
+## All rows in a table have the same unit of observation
+
+Each row in a table should describe the same kind of unit, e.g. an
+individual, a visit or a hospital. When the data contains information on
+different kinds of units, such as characteristics that are measured once
+per individual and measurements repeated at each visit, these should be
+stored in separate tables, linked by the ID variable.
+
+Bad example
+
+Some rows describe the individual (sex, birth year), others describe a
+visit (HbA1c), so the rows are of different kinds:
+
+id   time   sex   birth_year   hba1c
+---  -----  ----  -----------  ------
+1           f     1990
+1    0                         32
+1    3                         29
+2           m     1986
+2    0                         33
+2    3                         30
+
+Another bad example
+
+A row with hospital information placed among the patient rows:
+
+id    hospital   age   beds
+----  ---------  ----  -----
+1     A          34
+2     A          38
+A                      120
+3     B          42
+B                      85
+
+Better: a patient table (`id`, `hospital`, `age`) and a hospital table
+(`hospital`, `beds`), linked by `hospital`.
+
+Good example
+
+One table with one row per individual:
+
+id   sex   birth_year
+---  ----  -----------
+1    f     1990
+2    m     1986
+
+and one table with one row per individual and visit:
+
+id   time   hba1c
+---  -----  ------
+1    0      32
+1    3      29
+2    0      33
+2    3      30
+
+The two tables are linked by `id`. For the analysis they can be combined
+into one long table, where `sex` and `birth_year` are repeated on every
+row for the individual, see [Combining data from several
+files](#combining-files). In the combined table, the unit of observation
+is the visit, and `sex` and `birth_year` describe the individual at
+that visit.
 
 ## All cells contain only one value
 
@@ -466,12 +429,12 @@ id   sex   age   birth_region   birth_municipality
 2    m     38    25             C 
 3    m     42    24             B
 
-# Variable names
+## Variable names
 
 We recommend using a simple structure as it well works everywhere. Be
 consistent.
 
-## Use names in English
+### Use names in English
 
 * Do not use diacritics such as *å*, *ä*, *ö* or the like in variable
   names
@@ -480,7 +443,7 @@ Bad example: `Åtgärd`
 
 Good example: `treatment`
 
-## Separate parts in names with an underscore ("\_")
+### Separate parts in names with an underscore ("\_")
 
 * Do not use spaces, dots (".") or upper case letters to separate
   parts
@@ -493,7 +456,7 @@ An even better example: `cv_type`
 
 Use of underscore is often called "snake_case".
 
-## Keep your variable names short
+### Keep your variable names short
 
 Name variables so that the names provide a sufficiently clear
 description of the content. They do not have to be exhaustive. Short and
@@ -503,7 +466,7 @@ Bad example: `type_of_primary_cardiovascular_event`
 
 Good example: `cv_type`
 
-## Use only lower case letters
+### Use only lower case letters
 
 * Do not begin variable names with upper case letters
 * Do not use names with mixed cases ("CamelCase")
@@ -511,6 +474,23 @@ Good example: `cv_type`
 Bad example: `RespondentStatus`
 
 Good example: `respondent_status`
+
+### Variables measured at different time points {#variables-measured-at-different-time-points}
+
+Given that the dataset is in a wide format (see [Wide or long
+format?](#wide-or-long-format), variables measured at different time
+points should be given exactly the same name, except for a (short)
+suffix.
+
+Bad example: `Hba1c_at_baseline`, `hba1c_at_3month_followup`,
+`hba1c_12_mon_fu`
+
+Good example: `hba1c_0`, `hba1c_3m`, `hba1c_12m`
+
+If you have a [long](#wide-or-long-format) format for this kind of data,
+then the `hba1c` data should consist of one variable with the actual
+`hba1c` levels and another (`time`) with values such as 0, 3, 12 for
+each observation.
 
 ## Do not include explanations of codes in the variable name
 
@@ -522,6 +502,67 @@ An even worse example:
 Good example: `diabetes`
 
 Another good example: `type_primary_event`
+
+## Wide or long format? {#wide-or-long-format}
+
+Many datasets consists of data points from one measurement period, and
+the basic structure can be a fairly simple "rectangular" set of data. It
+is however also common with datasets where *time* is a fundamental
+variable. Follow-up of patients makes it necessary to have data on
+patients from baseline, from 3 months, 12 monts and possibly later than
+that. The structure in such cases has to take these different times into
+account, and there are basically two ways to do so: *wide* and *long*
+formats.
+
+There is no single correct structure for such data, it can even be
+necessary to have both structures in parallel due to the details for
+your software. As a consequence, switching from one format to the other
+is a common task. It can however be quite demanding, so it could be wise
+to consult a statistician when the need arises.
+
+Naturally this also applies for other cases where there is some
+repetition of similar measurements: different places, different parts of
+the body etc.
+
+Data from such instances in time can also be stored in different ways: 
+
+* As one file for each point in time 
+* As different worksheets in the same spreadsheet 
+* With all the observations in one single file
+
+If the structure is one of the two first you will probably have to join
+the parts together sooner or later. Such joining is described in [Data
+on the same individuals...](#data-on-the-same-individuals-in-more-than-one-place).
+
+### Wide format
+
+Here the basic observation is one "individual": one row per individual,
+several variables for each timepoint.
+
+Example:
+
+id   sex   hba1c_1   hba1c_2   hba1c_3 
+---  ----  --------  --------  --------
+1    m     34        36        38      
+2    f     32        32        33      
+
+### Long format
+
+The basic observation in such a structure is the combination of
+individual *and* timepoint. Then there is one row for each such
+combination, resulting in several rows for each individual.
+
+Example:
+
+id   sex   hba1c   time 
+---  ----  ------  -----
+1    m     34      1    
+1    m     36      2    
+1    m     38      3    
+2    f     32      1    
+2    f     32      2    
+2    f     33      3   
+
 
 # Documentation of variables and codes
 
@@ -559,23 +600,6 @@ part of your [codebook](#create-and-maintain-a-codebook).
 
 If you work with spreadsheets, you could at least use comments.
 
-## Variables measured at different time points {#variables-measured-at-different-time-points}
-
-Given that the dataset is in a wide format (see [Wide or long
-format?](#wide-or-long-format), variables measured at different time
-points should be given exactly the same name, except for a (short)
-suffix.
-
-Bad example: `Hba1c_at_baseline`, `hba1c_at_3month_followup`,
-`hba1c_12_mon_fu`
-
-Good example: `hba1c_0`, `hba1c_3m`, `hba1c_12m`
-
-If you have a [long](#wide-or-long-format) format for this kind of data,
-then the `hba1c` data should consist of one variable with the actual
-`hba1c` levels and another (`time`) with values such as 0, 3, 12 for
-each observation.
-
 ## Create and maintain a codebook {#create-and-maintain-a-codebook}
 
 A codebook describes the contents, structure, and layout of a data
@@ -588,65 +612,6 @@ an Excel file with one sheet containing explanations for variable names,
 another sheet with explanations of the codes used. A short example of a
 Excel code book is found in one of the appendices.
 
-# Wide or long format? {#wide-or-long-format}
-
-Many datasets consists of data points from one measurement period, and
-the basic structure can be a fairly simple "rectangular" set of data. It
-is however also common with datasets where *time* is a fundamental
-variable. Follow-up of patients makes it necessary to have data on
-patients from baseline, from 3 months, 12 monts and possibly later than
-that. The structure in such cases has to take these different times into
-account, and there are basically two ways to do so: *wide* and *long*
-formats.
-
-There is no single correct structure for such data, it can even be
-necessary to have both structures in parallel due to the details for
-your software. As a consequence, switching from one format to the other
-is a common task. It can however be quite demanding, so it could be wise
-to consult a statistician when the need arises.
-
-Naturally this also applies for other cases where there is some
-repetition of similar measurements: different places, different parts of
-the body etc.
-
-Data from such instances in time can also be stored in different ways: 
-
-* As one file for each point in time 
-* As different worksheets in the same spreadsheet 
-* With all the observations in one single file
-
-If the structure is one of the two first you will probably have to join
-the parts together sooner or later. Such joining is described in [Data
-on the same individuals...](#data-on-the-same-individuals-in-more-than-one-place).
-
-## Wide format
-
-Here the basic observation is one "individual": one row per individual,
-several variables for each timepoint.
-
-Example:
-
-id   sex   hba1c_1   hba1c_2   hba1c_3 
----  ----  --------  --------  --------
-1    m     34        36        38      
-2    m     32        32        33      
-
-## Long format
-
-The basic observation in such a structure is the combination of
-individual *and* timepoint. Then there is one row for each such
-combination, resulting in several rows for each individual.
-
-Example:
-
-id   sex   hba1c   time 
----  ----  ------  -----
-1    m     34      1    
-1    m     36      2    
-1    m     38      3    
-2    f     32      1    
-2    f     32      2    
-2    f     33      3    
 
 # Missing values {#missing-values}
 
@@ -783,6 +748,9 @@ unchanged, preferably also in some other folder than cleaned files
 and/or files with new derived variables. Raw data files could also be
 write-protected as an extra countermeasure against possible errors.
 
+
+# Work flow
+
 ## How should additions and corrections to data files be made?
 
 It is easier to say how additions and changes should *not* be made:
@@ -811,50 +779,8 @@ with many different but similar versions of the files. However, that is
 a small problem, and one that you can solve in the later stages of the
 process when there are files you clearly do not need anymore.
 
-## Multiple response {#multiple-response}
 
-One fairly common type of data which needs extra attention is when there
-could be more than one answer, as for example to the question *Which of
-the following medicines have been prescribed during the last year? One
-or more alternatives can be marked* followed by possible alternatives
-such as "substance A", "substance B" and so on.
-
-This kind of data can be dealt with in more than one way:
-
-### Only a few combinations, mostly only one of the alternative is chosen
-
-One single variable, combinations are entered as more than one code: 
-
-id   medicine 
----  --------- 
-1    a 
-2    a 
-3    b 
-4    ab 
-5    c
-
-This is technically possible, but not recommended. One common
-consequence is that there could be many different combinations, making
-it difficult to effectively summarize the variable..
-
-### Many possible combinations
-
-One column/variable for each alternative, where each alternative is a
-binary variable either with 0's and 1's or simply 1's: 
-
-id   med_1   med_2   med_3 
----  ------  ------  ------ 
-1    1       0       0 
-2    1       0       0
-3    0       1       0 
-4    1       1       0 
-5    0       0       1
-
-This is usually the best approach, both because the data can easily be
-summarized and because all information is available and fairly
-strightforward to set up into other formats.
-
-# Advice for manual entry of data
+# Advice for manual of data
 
 The recommendations made in this document are meant to be valid for any
 kind of data, irrespective of whether the source is someone else or if
@@ -892,14 +818,14 @@ separate worksheets in one single spreadsheet.
 
 Bad example: 
 
-id   sex   hba1c_1   hba1c_2   hba1c_3
+id   sex   hba1c_0   hba1c_3m   hba1c_12m
 ---  ----  --------  --------  --------
 1    m     34        36?       38 
 2    m     32        32        33 (error?)
 
 Good example: 
 
-id   sex   hba1c_1   hba1c_1_c   hba1c_2   hba1c_2_c   hba1c_3    hba1c_3_c
+id   sex   hba1c_0   hba1c_0_com   hba1c_3m   hba1c_3m_com   hba1c_12    hba1c_12_com
 ---  ----  --------  ----------  --------  ----------  ---------  ---------- 
 1    m     34                    36        ?           38         
 2    m     32                    32                    33         error?
@@ -925,7 +851,7 @@ especially relevant when you enter dates manually:
 
 Bad example: 
 
-id    sex   hba1c_1   hba1c_1_c   hba1c_2   hba1c_2_c   hba1c_3   hba1c_3_c
+id    sex   hba1c_0   hba1c_0_c   hba1c_3m   hba1c_3m_c   hba1c_12m   hba1c_12m_c
 ----  ----  --------  ----------  --------  ----------  --------  ---------- 
 1     m     34                    36        ?           38         
 2     m     32                    32                    33        error?
@@ -965,6 +891,13 @@ procedures will cause problems. On a more technical level, if you use
 Excel or similar, try also to add "validation" of the contents in the
 columns in order to minimize the risk for errors and inconsistencies.
 
+## Check the entered data
+
+Typing errors are unavoidable. Depending on the size and importance of
+the data, consider letting two persons enter the same data independently
+(double entry) and comparing the files, or re-checking a random sample
+of records against the source documents. For example,always  check minimum and
+maximum values and the frequencies of all codes.
 
 # Consistency again
 
@@ -1042,7 +975,7 @@ You could of course use a single syntax file for all parts - import of files, cl
 * Don't calculate new variables for combinations of your basic
   variables, such as a binary variable for "males_age_34_and_older",
   unless it is absolutely necessary. In most cases, you can use the
-  two variables "gender" and "age" together to filter out such
+  two variables "sex" and "age" together to filter out such
   records, leaving you with a lot fewer variables.
 
 # Other support at UMU {#support}
@@ -1254,3 +1187,93 @@ is placed in. You can also see the `Help` menu in the menu system.
 ## Stata
 
 ### Missing values
+
+# Related topics not covered in detail {#not-covered}
+
+## The structure of data files and folders
+
+A structured approach to storage of data and other documents in a
+research project is of course important. However, the level in this
+document is on a somewhat lower level with a focus on more practical
+aspects of data management. A good source for more details on structures
+on the higher level is an 
+[article](https://lakartidningen.se/klinik-och-vetenskap-1/2013/02/att-strukturera-och-dokumentera-forskningsprojekt/) by Eloranta et al, as well as information at the [UMU library
+web](https://www.umu.se/bibliotek/forskningsdata/samla-och-organisera/).
+
+## Anonymous or pseudonymized data
+
+In most research involving humans, issues of integrity and handling data
+on individuals securely are important. At the same time, the subjects
+are unique individuals, and some way of keeping track of everyone is
+needed. It has become common to use some *key*, an identifying variable.
+
+Procedures and legal frameworks for dealing with these issues are mostly
+general, but the local implementation is often specific to the actual
+organization. So in this document the choice has been not to cover these
+issues but rather to refer to frameworks which should be at place where
+you work.
+
+## FAIR data
+
+The concept of FAIR data (Findable, Accessible, Interoperable and
+Reusable) has been discussed during the last decade. As the [GO
+FAIR](https://www.go-fair.org) network describes the ambitions: 
+
+> The ultimate goal of FAIR is to optimise the reuse of data. To achieve this,
+metadata and data should be well-described so that they can be
+replicated and/or combined in different settings.
+
+The focus is on systems and structures to make data available and is
+part of a "movement" emphasizing "open data" and open science". This
+implies a focus on both legal and practical arrangements - repositories,
+identifiers for data,... - and are as such commendable. The suggestions
+put forward in this document certainly are in line with the suggestions
+made by the GO FAIR network. However, we limit the scope for this
+document to more direct suggestions for how you should work with your
+own datasets to simplify your research life. The possible extension into
+making research data comply to the FAIR principles is covered by
+university libraries, see for example [UMU: Research
+data](https://www.umu.se/bibliotek/forskningsdata). The recommendations
+made here should make this process smoother.
+
+## Storage of data
+
+Researchers and students involved in the kind of research we have
+focused upon here are active in different organizational settings:
+mainly within universities, mainly in clinical work or mixtures of the
+two, within a smaller group or with a multicentre approach spanning an
+entire country or even several countries. Depending on the organization
+you find yourself in, there are hopefully structures in place for
+storing your research data in a secure way. However, the practical
+arrangements are so different that it is not possible to provide any
+specific suggestions here.
+
+## Data management plans
+
+The concept of data management plans (DMP) has become emphasized in many
+contexts. Funding agencies increasingly require that applications
+contain such DMP's. The basic idea is that a DMP should provide
+information on how research data is managed throughout the project, and
+the purpose is to ensure that data is handled securely, legally and
+ethically. A good source is [Checklist for data management
+plans](https://snd.se/en/resources/checklist-data-management-plans)
+provided by [the Swedish National Data Service
+(SND)](https://snd.se/en).
+
+## Archiving
+
+There are legal requirements for the archiving of completed research
+projects: *what*, *how*, *for how long* are typical questions.
+Universities and health care providers have their own implementations
+for the procedures involved.
+
+## Manuals for particular software systems
+
+Software used for statistical analyses encompass a range of systems,
+from spreadsheets to more comprehensive systems specifically designed
+for statistics. There is a lot of material for almost any software, such
+as style guides or more technical details for how the system should be
+used. The scope for this document is however a general one, so the main
+text will not cover details for any particular system. There are however
+some software-specific notes for some of the aspects covered in the main
+text in the [Appendices](#appendices).
