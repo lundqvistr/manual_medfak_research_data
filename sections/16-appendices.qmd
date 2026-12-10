@@ -2,7 +2,7 @@
 
 ## Codebook in Excel
 
-A codebook should provide clear descriptions of variables and codes used. There is not any definite template for how codeboks should be structured, and it is possible that you can use the siftware of your choice to set up a codebook. In case you do not use such support, codebooks can be set up in Excel or similar.
+A codebook should provide clear descriptions of variables and codes used. There is not any definite template for how codeboks should be structured, and it is possible that you can use the software of your choice to set up a codebook. In case you do not use such support, codebooks can be set up in Excel or similar.
 
 One example is the way Socialstyrelsen delivers data. The following is from LISA:
 
