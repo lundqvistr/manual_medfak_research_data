@@ -38,6 +38,7 @@ format:
     toc-location: right
     number-sections: true
     code-fold: true
+    embed-resources: true
 
 execute:
   freeze: true
