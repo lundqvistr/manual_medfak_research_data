@@ -2,7 +2,7 @@
 
 * [The FAIR principles](https://www.go-fair.org/fair-principles)
 * Svensk Nationell datatjänst (SND), <https://snd.se/sv>
-* Reproducible research?
+<!-- * Reproducible research? -->
 * [R for Data Science (2nd ed)](https://r4ds.hadley.nz/)
 * Corti, L., Van den Eynden, V., Bishop, L., Woollard, M. (2019),
   [Managing and Sharing Research Data - A Guide to Good

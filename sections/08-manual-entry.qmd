@@ -100,7 +100,8 @@ are unnecessarily different. Some examples:
 * Data is structured and stored in an Excel file with a "visual"
   layout rather than having separate files or at least separate
   worksheets for each centre
-* [? Andra exempel?]{.mark}
+
+<!-- ? Andra exempel? -->
 
 The overall recommendation is that you devote time and energy on
 communication and calibrating the procedures for data entry. Also try to

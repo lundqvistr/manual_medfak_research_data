@@ -53,7 +53,7 @@ graph LR
   B --> |Analysis| C(Results)     
 ```
 
-Eller detta?
+<!-- Eller detta? -->
 
 ```{mermaid}
 graph LR
@@ -69,7 +69,9 @@ file", i.e. the analysis part is not covered.
 There are of course projects where there is only one kind of data
 source, either only data from others or only manually entered data, but
 the description is meant to cover the following steps:
-[Måste uppdateras]
+
+<!-- Måste uppdateras -->
+
 * Import of data
 * Cleaning
 * Matching data in more than one file into one single file
