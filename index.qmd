@@ -1,5 +1,5 @@
 ::: {.callout-important}
-## Work in progress
+## Work in progress; suggested titles Umuverse; Tidy data at umu
 :::
 
 # Introduction
@@ -73,7 +73,7 @@ file", i.e. the analysis part is not covered.
 There are of course projects where there is only one kind of data
 source, either only data from others or only manually entered data, but
 the description is meant to cover the following steps:
-
+[Måste uppdateras]
 * Import of data
 * Cleaning
 * Matching data in more than one file into one single file
@@ -267,7 +267,7 @@ In the following examples, there are often combinations of flaws, not
 just the ones mentioned in the header. Especially important are the
 missing cells, see [Missing values](#missing-values).
 
-## Each column corresponds to one variable in the dataset
+### Each column corresponds to one variable in the dataset
 
 Bad example
 
@@ -336,7 +336,7 @@ id    time   sex   age   hba1c
       2                  29    
 2     1      m     38    33    
       2                  30    
-3     1      m     38    31    
+3     1      m     42    31    
       2                  32    
 
 A better example
@@ -347,8 +347,8 @@ id   time   sex   age   hba1c
 1    2      f     34    29    
 2    1      m     38    33    
 2    2      m     38    30    
-3    1      m     38    31    
-3    2      m     38    32    
+3    1      m     42    31    
+3    2      m     42    32    
 
 If the unit of observation is a unique combination of more than one
 variable, such as here with `id` and  `time`, then all cells should be filled
@@ -423,48 +423,7 @@ Bad example: `RespondentStatus`
 
 Good example: `respondent_status`
 
-## Multiple response {#multiple-response}
 
-One fairly common type of data which needs extra attention is when there
-could be more than one answer, as for example to the question *Which of
-the following medicines have been prescribed during the last year? One
-or more alternatives can be marked* followed by possible alternatives
-such as "substance A", "substance B" and so on.
-
-This kind of data can be dealt with in more than one way:
-
-### Only a few combinations, mostly only one of the alternative is chosen
-
-One single variable, combinations are entered as more than one code: 
-
-id   medicine 
----  --------- 
-1    a 
-2    a 
-3    b 
-4    ab 
-5    c
-
-This is technically possible, but not recommended. One common
-consequence is that there could be many different combinations, making
-it difficult to effectively summarize the variable..
-
-### Many possible combinations
-
-One column/variable for each alternative, where each alternative is a
-binary variable either with 0's and 1's or simply 1's: 
-
-id   med_1   med_2   med_3 
----  ------  ------  ------ 
-1    1       0       0 
-2    1       0       0
-3    0       1       0 
-4    1       1       0 
-5    0       0       1
-
-This is usually the best approach, both because the data can easily be
-summarized and because all information is available and fairly
-strightforward to set up into other formats.
 ## Create and maintain a codebook {#create-and-maintain-a-codebook}
 
 A codebook describes the contents, structure, and layout of a data
@@ -518,7 +477,7 @@ Example:
 id   sex   hba1c_1   hba1c_2   hba1c_3 
 ---  ----  --------  --------  --------
 1    m     34        36        38      
-2    m     32        32        33      
+2    f     32        32        33      
 
 ## Long format
 
@@ -738,6 +697,9 @@ unchanged, preferably also in some other folder than cleaned files
 and/or files with new derived variables. Raw data files could also be
 write-protected as an extra countermeasure against possible errors.
 
+
+# Work flow
+
 ## How should additions and corrections to data files be made?
 
 It is easier to say how additions and changes should *not* be made:
@@ -805,14 +767,14 @@ separate worksheets in one single spreadsheet.
 
 Bad example: 
 
-id   sex   hba1c_1   hba1c_2   hba1c_3
+id   sex   hba1c_0   hba1c_3m   hba1c_12m
 ---  ----  --------  --------  --------
 1    m     34        36?       38 
 2    m     32        32        33 (error?)
 
 Good example: 
 
-id   sex   hba1c_1   hba1c_1_c   hba1c_2   hba1c_2_c   hba1c_3    hba1c_3_c
+id   sex   hba1c_0   hba1c_0_com   hba1c_3m   hba1c_3m_com   hba1c_12    hba1c_12_com
 ---  ----  --------  ----------  --------  ----------  ---------  ---------- 
 1    m     34                    36        ?           38         
 2    m     32                    32                    33         error?
@@ -838,7 +800,7 @@ especially relevant when you enter dates manually:
 
 Bad example: 
 
-id    sex   hba1c_1   hba1c_1_c   hba1c_2   hba1c_2_c   hba1c_3   hba1c_3_c
+id    sex   hba1c_0   hba1c_0_c   hba1c_3m   hba1c_3m_c   hba1c_12m   hba1c_12m_c
 ----  ----  --------  ----------  --------  ----------  --------  ---------- 
 1     m     34                    36        ?           38         
 2     m     32                    32                    33        error?
@@ -878,6 +840,13 @@ procedures will cause problems. On a more technical level, if you use
 Excel or similar, try also to add "validation" of the contents in the
 columns in order to minimize the risk for errors and inconsistencies.
 
+## Check the entered data
+
+Typing errors are unavoidable. Depending on the size and importance of
+the data, consider letting two persons enter the same data independently
+(double entry) and comparing the files, or re-checking a random sample
+of records against the source documents. For example,always  check minimum and
+maximum values and the frequencies of all codes.
 
 # Consistency again
 
@@ -955,7 +924,7 @@ You could of course use a single syntax file for all parts - import of files, cl
 * Don't calculate new variables for combinations of your basic
   variables, such as a binary variable for "males_age_34_and_older",
   unless it is absolutely necessary. In most cases, you can use the
-  two variables "gender" and "age" together to filter out such
+  two variables "sex" and "age" together to filter out such
   records, leaving you with a lot fewer variables.
 
 # Other support at UMU {#support}
