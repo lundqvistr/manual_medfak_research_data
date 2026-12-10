@@ -20,7 +20,7 @@ hampered. Some typical problems:
   should be able to keep track of and report such reasons and the
   frequence with which they have occurred.
 * Depending on software, missing values are in some systems coded with
-  numerical values, such as 999 eller -999. If these are not defined
+  numerical values, such as 999 or -999. If these are not defined
   as missing values, any calculation of such a variable will be
   erroneus.
 

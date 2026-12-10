@@ -60,7 +60,7 @@ especially relevant when you enter dates manually:
 * Avoid formats for dates which can be misunderstood: 121110 could mean Nov 10 2012, Nov 12 2010 or even Dec 11 2010.
 * A good way to enter dates in line with international standards (ISO 8601) is the YYYY-MM-DD format, i.e. four digits for the year and two for month and day respectively. The "-" separator is preferred, but not always necessary.
 * A safe way to enter dates (and times if needed) is to use separate
-  variabels for year, month and day (and possibly hour, minute and
+  variables for year, month and day (and possibly hour, minute and
   second too). There are most certainly procedures in your statistical
   software which can be used to combine these into a working date/time
   variable.
