@@ -1,0 +1,13 @@
+# Some final warnings
+
+* Don't calculate the time between events by manual calculations based
+  on your calendar. There are always better ways to do this in your
+  software.
+* Don't try to combine data stored in separate files by manual
+  cut-and-paste operations. See [Compilation of data split into pieces
+  into one dataset](06-miscellaneous.qmd#compilation-of-data-split-into-pieces-into-one-dataset).
+* Don't calculate new variables for combinations of your basic
+  variables, such as a binary variable for "males_age_34_and_older",
+  unless it is absolutely necessary. In most cases, you can use the
+  two variables "sex" and "age" together to filter out such
+  records, leaving you with a lot fewer variables.

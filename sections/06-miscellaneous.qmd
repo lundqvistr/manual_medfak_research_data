@@ -1,0 +1,86 @@
+# Miscellaneous
+
+## Data on the same individuals in more than one place {#data-on-the-same-individuals-in-more-than-one-place}
+
+It is sometimes good to store data for the same individuals in different
+files. However, those files must often be combined into one single study
+file before you can begin with your analyses. Then it is necessary to
+have a common "key" variable in all parts meant to be joined:
+"personnummer" or some other identifying variable. The "key" could also
+consist of more than one variable, e.g. `id` *and* `time` if the basic
+unit of observation is one particular individual at a specific point in
+time.
+
+For variables with any kind of repetition, in time or otherwise, it is
+also good to have the same names and formats when data in parts are to
+be joined, see [Variables measured at different time
+points](03-principles.qmd#variables-measured-at-different-time-points).
+
+## Compilation of data split into pieces into one dataset {#compilation-of-data-split-into-pieces-into-one-dataset}
+
+Data stored in separate parts must in most cases be compiled into one
+dataset, a process often called "matching", "merging" or "joining". The
+most straightforward matching is when you have one row for each
+individual in all files, a 1-to-1 matching. Another kind of matching is
+when you want to assign information from one file with unique records
+for each individual into a file with many rows for the individuals
+involved, a so called 1-to-n or 1-to-many matching.
+
+These matching procedures can be made in any decent statistical
+software. It could however be quite demanding to make it work, so do not
+hesitate to consult a statistician.
+
+## Import of files from others
+
+It is common to have datasets coming from other sources:
+Socialstyrelsen, other data bases and the like, where their export is
+done into files in formats you do not use yourself. For example are
+files from Socialstyrelsen often SAS files, and you might work wth SPSS,
+Stata or R. Files of this kind can almost always be imported directly
+into your statistical software.
+
+There can still be problems depending on the structure in the files you
+receive. One common example is when a numeric variables such as dates
+are formatted as "string" variables rather than numeric variables. Such
+variables can usually be converted into the format you need, but the
+time needed for such conversions can be quite demanding.
+
+As a general rule, try to communicate with the organization, preferably
+*before* they send files to you, in order to see if they can send files
+in formats which are as easy for you to work with as possible. Do not
+simply accept files in the format they use.
+
+Another advice is to see if you can get the source to send files in both
+*their* preferred format and other formats. It might be possible for
+them to send SPSS, Stata or R data files. They can also always export
+data files into non-proprietary formats such as comma or tab-delimited
+files. You can always import such files yourself. In this process, you
+are usually able to control the finer details of the import, so even it
+this could be seen as a rather laborious workaround, it can still take
+less time than converting variables *after* import.
+
+## Should all parts of the datasets be put in good order?
+
+As has been stated elsewhere in this document, data often comes from
+different sources: your own manually entered data, external databases,
+data collected by others or the like.
+
+In the case of data from other sources, you are not in complete control
+yourself. There might be a lot of variables already named, having more
+or less complete documentation, and the structures might not be in line
+with the recommendations made here. Then you have to make a decision
+about to what extent "old" structures should be changed. There is not
+any simple rule for how to proceed in such cases. You could limit your
+efforts to your own newly derived variables only, or you could set out
+to change all of the old variables.
+
+Our recommendation is that whatever approach is chosen, you should try
+to make these decisions early in the process. It does not become easier
+to set up a good structure for the data later.
+
+## The raw data file
+
+The original datafiles containg raw data should be kept raw, i.e.
+unchanged, preferably also in some other folder than cleaned files
+and/or files with new derived variables. Raw data files could also be
+write-protected as an extra countermeasure against possible errors.

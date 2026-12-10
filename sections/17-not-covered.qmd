@@ -1,0 +1,89 @@
+# Related topics not covered in detail {#not-covered}
+
+## The structure of data files and folders
+
+A structured approach to storage of data and other documents in a
+research project is of course important. However, the level in this
+document is on a somewhat lower level with a focus on more practical
+aspects of data management. A good source for more details on structures
+on the higher level is an 
+[article](https://lakartidningen.se/klinik-och-vetenskap-1/2013/02/att-strukturera-och-dokumentera-forskningsprojekt/) by Eloranta et al, as well as information at the [UMU library
+web](https://www.umu.se/bibliotek/forskningsdata/samla-och-organisera/).
+
+## Anonymous or pseudonymized data
+
+In most research involving humans, issues of integrity and handling data
+on individuals securely are important. At the same time, the subjects
+are unique individuals, and some way of keeping track of everyone is
+needed. It has become common to use some *key*, an identifying variable.
+
+Procedures and legal frameworks for dealing with these issues are mostly
+general, but the local implementation is often specific to the actual
+organization. So in this document the choice has been not to cover these
+issues but rather to refer to frameworks which should be at place where
+you work.
+
+## FAIR data
+
+The concept of FAIR data (Findable, Accessible, Interoperable and
+Reusable) has been discussed during the last decade. As the [GO
+FAIR](https://www.go-fair.org) network describes the ambitions: 
+
+> The ultimate goal of FAIR is to optimise the reuse of data. To achieve this,
+metadata and data should be well-described so that they can be
+replicated and/or combined in different settings.
+
+The focus is on systems and structures to make data available and is
+part of a "movement" emphasizing "open data" and open science". This
+implies a focus on both legal and practical arrangements - repositories,
+identifiers for data,... - and are as such commendable. The suggestions
+put forward in this document certainly are in line with the suggestions
+made by the GO FAIR network. However, we limit the scope for this
+document to more direct suggestions for how you should work with your
+own datasets to simplify your research life. The possible extension into
+making research data comply to the FAIR principles is covered by
+university libraries, see for example [UMU: Research
+data](https://www.umu.se/bibliotek/forskningsdata). The recommendations
+made here should make this process smoother.
+
+## Storage of data
+
+Researchers and students involved in the kind of research we have
+focused upon here are active in different organizational settings:
+mainly within universities, mainly in clinical work or mixtures of the
+two, within a smaller group or with a multicentre approach spanning an
+entire country or even several countries. Depending on the organization
+you find yourself in, there are hopefully structures in place for
+storing your research data in a secure way. However, the practical
+arrangements are so different that it is not possible to provide any
+specific suggestions here.
+
+## Data management plans
+
+The concept of data management plans (DMP) has become emphasized in many
+contexts. Funding agencies increasingly require that applications
+contain such DMP's. The basic idea is that a DMP should provide
+information on how research data is managed throughout the project, and
+the purpose is to ensure that data is handled securely, legally and
+ethically. A good source is [Checklist for data management
+plans](https://snd.se/en/resources/checklist-data-management-plans)
+provided by [the Swedish National Data Service
+(SND)](https://snd.se/en).
+
+## Archiving
+
+There are legal requirements for the archiving of completed research
+projects: *what*, *how*, *for how long* are typical questions.
+Universities and health care providers have their own implementations
+for the procedures involved.
+
+## Manuals for particular software systems
+
+Software used for statistical analyses encompass a range of systems,
+from spreadsheets to more comprehensive systems specifically designed
+for statistics. There is a lot of material for almost any software, such
+as style guides or more technical details for how the system should be
+used. The scope for this document is however a general one, so the main
+text will not cover details for any particular system. There are however
+some software-specific notes for some of the aspects covered in the main
+text in the [Appendices](16-appendices.qmd).

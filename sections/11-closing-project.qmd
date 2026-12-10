@@ -1,0 +1,15 @@
+# When the project is about to be closed?
+
+* Contact the person or unit responsible for archiving in order to
+  find out what parts of your files and documents should be archived,
+  what formats they prefer and how the whole package should be stored.
+* Create codebooks for your data files.
+* Save the codebook in different formats: as plain text, pdf, HTML,
+  Word, Excel, simply in any format which could be suitable for
+  another reader.
+* Save the data in the format used in your software system.
+* Save the data in non-proprietary formats such as CSV or tab
+  separated, perhaps also in proprietary formats such as Excel or SAS
+  files. Here the most important are the non-proprietary formats since
+  such files should be possible to read in all systems. However,
+  keeping other formats can simplify future use.

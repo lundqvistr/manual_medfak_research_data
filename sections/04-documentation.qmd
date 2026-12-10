@@ -1,0 +1,47 @@
+# Documentation of variables and codes
+
+## If possible, assign explanatory "labels" to variables
+
+Variables should of course be understandable. This is however not always
+that simple to achieve, especially if a variable name is short and there
+are many versions of the content, e.g. `dog1` and `dog5` for a child
+being allergic (yes/no) to dogs at 1 and 5 years of age respectively. In
+such cases, it is critical to assign good explanations to the variables.
+How this is done depends on your software. Irrespective of how you set
+up such explanatory labels, you should always keep a system for this
+kind of information.
+
+If the software you use allows such labels to be set, then your
+analyses could also be simplified with such labels since the output -
+tables and graphs - in many software systems will make direct use of 
+these labels in full text.
+
+## Categorical variables - numerical or text/string?
+
+Categorical variables such as age group *can* consist of text in string
+formats, i.e. stored as text rather than numbers, such as "25-64", "65-".
+Most statistical software can handle such formats. However, it is often
+simpler to use numerical codes, so if you use string formatted
+variables, be prepared to convert these to numerical ones.
+
+## Codes should be assigned explanations
+
+Categorical variables consist of markers for categories, such as age
+group. The codes used in such variables must be assigned explanations.
+The suggestions made for variables are valid or codes too: they should
+be informative but not longer than needed. These codes are an important
+part of your [codebook](#create-and-maintain-a-codebook).
+
+If you work with spreadsheets, you could at least use comments.
+
+## Create and maintain a codebook {#create-and-maintain-a-codebook}
+
+A codebook describes the contents, structure, and layout of a data
+collection. More specifically explanations of variables, units for
+measurement variables, explanation of codes used in categorical
+variables, codes used for missing values and other attributes of the
+variables in your dataset. There are routines in the software most
+commonly used to generate such codebooks, but it could also consist of
+an Excel file with one sheet containing explanations for variable names,
+another sheet with explanations of the codes used. A short example of a
+Excel code book is found in one of the appendices.

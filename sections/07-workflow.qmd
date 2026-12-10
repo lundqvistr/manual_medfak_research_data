@@ -1,0 +1,29 @@
+# Work flow
+
+## How should additions and corrections to data files be made?
+
+It is easier to say how additions and changes should *not* be made:
+manual changes in the datafiles. Such changes seldom leave any trace,
+and it could become impossible to to understand what changes have been
+made. A better approach is to use scripts/syntax. If scripts are not
+used, then all such changes should be clearly documented in a log book.
+
+Changes should also be made in new copies of the file rather than
+keeping one single file, see [Version control](#version-control).
+
+## Backup
+Backup is important. The simple solution is to store all files at secure 
+servers made available where you work. If such resources are not available 
+or if you for some other reason want to set up backup procedures yourself, 
+make sure backup is done systematically and with regular intervals. 
+
+## Version control {#version-control}
+
+There are systems available for version control, e.g. "git" or "github",
+which are particularly suitable for R users. However, for users of other
+systems, git may not provide a smooth workflow, so other alternatives
+should be used. A simple solution is to add the current date in the file
+names whenever a change is made. In that way, you might perhaps end up
+with many different but similar versions of the files. However, that is
+a small problem, and one that you can solve in the later stages of the
+process when there are files you clearly do not need anymore.

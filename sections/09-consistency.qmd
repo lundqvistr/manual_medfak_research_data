@@ -1,0 +1,12 @@
+# Consistency again
+
+It is often not so easy to be consistent. During the research process
+where you assign names to new derived variables, add explanatory labels
+to the variables and to codes used, maintain a codebook, there are a
+number of steps where choices have to be made and where inconsistencies
+can enter. As authors of this document, we cannot claim that we succeed
+in being entirely consistent ourselves. The basic message here is
+however that you should strive to be as consistent as possible. The more
+consistent, the better. And you should not hope that it will get any
+easier in the future. The gaps left behind today will most often not be
+covered later.
