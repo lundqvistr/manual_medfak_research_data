@@ -4,52 +4,34 @@
 
 # Introduction
 
-The authors of the present document work as biostatisticians where we
-encounter data from many different projects. We have seen many examples
-of data files structured in ways that have been demanding for both
-ourselves and the final users. Usually, a typical basic course of
-biostatistics does not cover the aspects we aim at here, namely how to
-set up a good data structure, despite this being a fundamental part of
-analysing data.
+Working as biostatisticians,  we encounter data from many different projects across the medical field. We have have often seen examples
+of data files structured in ways that have made the work of research har , both for us and fot other researchers using them. Yet how to set up a good data structure is rarely covered in a basic biostatistics course, even though it is a fundamental part of data analysis.
 
-A PhD student who has only recently begun his or her research career
-cannot be expected to know how to structure a data file in a way that
-facilitates research on the data for many years to come. Thus, the
-student is therefore dependent on their supervisor and others involved
-having sufficient knowledge in this area, and also on that knowledge
-being effectively communicated early in the doctoral training. This is a
+AA PhD student at the start of their research career can't be expected to know how to structure a data file so that it stays useful for years to come. Te student therefore depends on the supervisor and others in the project knowing enough about this, and on that knowledge being passed on early in the doctoral training. This is a fragile system This is a
 fragile system.
 
-Our hope is that this document will offer useful guidance on how to
-avoid issues related to data management, analysis, and archiving,
-facilitating work for all researchers/staff involved, both during and
-after the course of the research project. We also hope that if the
-recommendations are followed in a broader context at the medical faculty
-at UMU, this will simplify collaboration across research groups.
-Ultimately, the goal is to increase the quality of the research.
 
-It should be noted that the entire document is to be regarded as a "Work in progress". It will evolve, hopefully with input from yourself and other readers.
 
 # What is this document?
 
 This document is intended as a template for how to structure research
-data files at the Medical faculty of Umeå University.
+data files at the Medical faculty of Umeå University. We hope it will help researchers and staff avoid problems with data management, analysis and archiving, both during a project and after it ends. If the recommendations are adopted widely across the faculty, they should also make it easier for research groups to collaborate.
+Ultimately, the goal is to increase the quality of the research.
 
 The recommendations made here are valid and relevant for projects
 especially in their beginning stages. Having well-designed structures
 from the outset will usually not increase the total amount of time and
 resources spent on data management, but rather simplify subsequent work.
 
-In case you are not involved in medical research, we still hope that the
-suggestions made here are relevant to you. After all, even though there
-are many fields in science, there are also many common tasks in the
-analysis of the data.
+If you work outside medical research, we hope you will still find the suggestions useful. Research fields differ, but many of the tasks involved in analysing data are the same.
 
 We do not claim that the suggestions made here are the only possible
 ways to work or the unequivocally "best" ways. We do however claim that
 the approach suggested is simple enough to use in most or even all
 research projects, and that adherence to the suggestions can be expected
 to make your life in research smoother.
+
+It should be noted that the document is a "Work in progress". It will evolve, hopefully with input from yourself and other readers.
 
 # For whom is this document written?
 
@@ -505,6 +487,48 @@ then the `hba1c` data should consist of one variable with the actual
 `hba1c` levels and another (`time`) with values such as 0, 3, 12 for
 each observation.
 
+## Multiple response {#multiple-response}
+
+One fairly common type of data which needs extra attention is when there
+could be more than one answer, as for example to the question *Which of
+the following medicines have been prescribed during the last year? One
+or more alternatives can be marked* followed by possible alternatives
+such as "substance A", "substance B" and so on.
+
+This kind of data can be dealt with in more than one way:
+
+### Only a few combinations, mostly only one of the alternative is chosen
+
+One single variable, combinations are entered as more than one code: 
+
+id   medicine 
+---  --------- 
+1    a 
+2    a 
+3    b 
+4    ab 
+5    c
+
+This is technically possible, but not recommended. One common
+consequence is that there could be many different combinations, making
+it difficult to effectively summarize the variable..
+
+### Many possible combinations
+
+One column/variable for each alternative, where each alternative is a
+binary variable either with 0's and 1's or simply 1's: 
+
+id   med_1   med_2   med_3 
+---  ------  ------  ------ 
+1    1       0       0 
+2    1       0       0
+3    0       1       0 
+4    1       1       0 
+5    0       0       1
+
+This is usually the best approach, both because the data can easily be
+summarized and because all information is available and fairly
+strightforward to set up into other formats.
 ## Create and maintain a codebook {#create-and-maintain-a-codebook}
 
 A codebook describes the contents, structure, and layout of a data
@@ -740,50 +764,8 @@ with many different but similar versions of the files. However, that is
 a small problem, and one that you can solve in the later stages of the
 process when there are files you clearly do not need anymore.
 
-## Multiple response {#multiple-response}
 
-One fairly common type of data which needs extra attention is when there
-could be more than one answer, as for example to the question *Which of
-the following medicines have been prescribed during the last year? One
-or more alternatives can be marked* followed by possible alternatives
-such as "substance A", "substance B" and so on.
-
-This kind of data can be dealt with in more than one way:
-
-### Only a few combinations, mostly only one of the alternative is chosen
-
-One single variable, combinations are entered as more than one code: 
-
-id   medicine 
----  --------- 
-1    a 
-2    a 
-3    b 
-4    ab 
-5    c
-
-This is technically possible, but not recommended. One common
-consequence is that there could be many different combinations, making
-it difficult to effectively summarize the variable..
-
-### Many possible combinations
-
-One column/variable for each alternative, where each alternative is a
-binary variable either with 0's and 1's or simply 1's: 
-
-id   med_1   med_2   med_3 
----  ------  ------  ------ 
-1    1       0       0 
-2    1       0       0
-3    0       1       0 
-4    1       1       0 
-5    0       0       1
-
-This is usually the best approach, both because the data can easily be
-summarized and because all information is available and fairly
-strightforward to set up into other formats.
-
-# Advice for manual entry of data
+# long or wide of data
 
 The recommendations made in this document are meant to be valid for any
 kind of data, irrespective of whether the source is someone else or if
