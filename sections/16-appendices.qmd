@@ -6,15 +6,15 @@ A codebook should provide clear descriptions of variables and codes used. There 
 
 One example is the way Socialstyrelsen delivers data. The following is from LISA:
 
-![Sheet 1: Tabeller, an overall list of files delivered](../images/sos_codebook_1.png)
+![Sheet 1: Tabeller, an overall list of files delivered](/images/sos_codebook_1.png)
 
 The second sheet contains details about the variables:
 
-![Sheet 2: Variabler, an list of variables in all files delivered](../images/sos_codebook_2.png)
+![Sheet 2: Variabler, an list of variables in all files delivered](/images/sos_codebook_2.png)
 
 The third sheet lists explanations of codes used:
 
-![Sheet 3: Metadata, an overall list of files delivered](../images/sos_codebook_3.png)
+![Sheet 3: Metadata, an overall list of files delivered](/images/sos_codebook_3.png)
 
 This could of course be explanded with details such as units for measurements or other relevant information about the dataset.
 
