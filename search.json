@@ -524,7 +524,7 @@
     "href": "sections/16-appendices.html#codebook-in-excel",
     "title": "16  Appendices",
     "section": "",
-    "text": "Sheet 1: Tabeller, an overall list of files delivered\n\n\n\n\n\n\nSheet 2: Variabler, an list of variables in all files delivered\n\n\n\n\n\n\nSheet 3: Metadata, an overall list of files delivered",
+    "text": "Sheet 1: Tabeller, an overall list of files delivered\n\n\n\n\n\n\nSheet 2: Variabler, a list of variables in all files delivered\n\n\n\n\n\n\nSheet 3: Metadata, a list of codes used",
     "crumbs": [
       "<span class='chapter-number'>16</span>  <span class='chapter-title'>Appendices</span>"
     ]
