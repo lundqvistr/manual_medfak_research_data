@@ -1,4 +1,4 @@
-# Advice for manual of data
+# Advice for manual entry of data
 
 The recommendations made in this document are meant to be valid for any
 kind of data, irrespective of whether the source is someone else or if
@@ -12,9 +12,9 @@ Data could be entered in a number of ways:
 
 System                                            Comments 
 -------------------                               -----------------------------------------------------------------
-Excel/spreadsheets                                Possible, flexible and available, but not particlarly safe. Consider adding "validation" to the data entry. 
-Statistical software (SPSS, Stata R,...)          Works similarly to spreadsheets, perhaps less flexible and usually without validation procedures. 
-Redcap or other systems for "case report forms"   Works quite well, validation is possible, data can be exported to formats suitable for import into statistical software. 
+Excel/spreadsheets                                Possible, flexible and available, but not particularly safe. Consider adding "validation" to the data entry. 
+Statistical software (SPSS, Stata, R, ...)        Works similarly to spreadsheets, perhaps less flexible and usually without validation procedures. 
+REDCap or other systems for "case report forms"   Works quite well, validation is possible, data can be exported to formats suitable for import into statistical software. 
 Database systems: MS Access, SQL,...              Perhaps the safest tool, however setting up a good database structure is not always that straightforward. 
 
 ## Keep the structure simple in order to minimize errors
@@ -23,12 +23,12 @@ Whatever structure, one single file for all data or data split in
 separate parts, make your utmost to set up a *simple* structure which is
 easy for all involved parties to understand and follow. Simplicity,
 consistency and ease of use is the best way to minimize errors and to
-avoid timeconsuming pitfalls.
+avoid time-consuming pitfalls.
 
 ## Different worksheets or different files for data in the same individuals
 
 If you use a spreadsheet for manual entry and there are different
-sources for the basic sources, such as repeated data from different time
+sources for the data, such as repeated data from different time
 points, then the different pieces can be stored as separate files or as
 separate worksheets in one single spreadsheet.
 
@@ -115,5 +115,5 @@ columns in order to minimize the risk for errors and inconsistencies.
 Typing errors are unavoidable. Depending on the size and importance of
 the data, consider letting two persons enter the same data independently
 (double entry) and comparing the files, or re-checking a random sample
-of records against the source documents. For example,always  check minimum and
+of records against the source documents. For example, always check minimum and
 maximum values and the frequencies of all codes.
